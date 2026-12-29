@@ -1,0 +1,31 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<style>:root{color-scheme:light dark}body{font:16px system-ui;margin:16px;background:Canvas}iframe{border:1px solid #8886;border-radius:12px;width:100%;box-sizing:border-box}.full{position:fixed;inset:0;height:100%!important}</style>
+<p>I need you for this step.</p>
+<iframe id="app" sandbox="allow-scripts allow-forms" allow="clipboard-write" style="height:320px"></iframe>
+<script>
+// A chat program's side of a card, as T3 Code has it: the page is in a frame without any rights, and only its own tools can be called.
+const app = document.getElementById("app"), dark = matchMedia("(prefers-color-scheme: dark)").matches;
+let mode = "inline";
+window.links = []; window.heights = [];
+const post = (more) => app.contentWindow.postMessage({ jsonrpc: "2.0", ...more }, "*");
+const context = () => ({ theme: dark ? "dark" : "light", displayMode: mode, availableDisplayModes: ["inline", "fullscreen"], containerDimensions: { width: innerWidth - 32, maxHeight: 420 } });
+// T3 Code's phone app: this copy of the card is ended, and a new one opens on a screen of its own.
+async function remount(to) {
+  post({ id: "end", method: "ui/resource-teardown", params: {} });
+  await new Promise((done) => { window.torn = done; setTimeout(done, 1000); });
+  mode = to; app.className = mode === "fullscreen" ? "full" : "";
+  app.srcdoc = ""; setTimeout(() => app.srcdoc = window.card, 300);
+}
+addEventListener("message", async ({ source, data }) => {
+  if (source !== app.contentWindow || data?.jsonrpc !== "2.0") return;
+  const { id, method, params } = data, answer = (result) => post({ id, result });
+  if (method === "ui/initialize") answer({ protocolVersion: params.protocolVersion, hostInfo: { name: "test" }, hostCapabilities: {}, hostContext: context() });
+  else if (method === "ui/notifications/initialized") post({ method: "ui/notifications/tool-input", params: { arguments: { id: window.request } } });
+  else if (method === "ui/notifications/size-changed") { heights.push(params.height); app.style.height = Math.min(params.height, 420) + "px"; }
+  else if (method === "tools/call") callTool(params.name, params.arguments).then(answer, (error) => post({ id, error: { code: -32000, message: String(error) } }));
+  else if (method === "ui/open-link") { links.push(params.url); answer({}); }
+  else if (method === "ui/request-display-mode" && window.remounts) { await remount(params.mode); answer({ mode }); }
+  else if (id === "end") window.torn();
+  else if (method === "ui/request-display-mode") { mode = params.mode; app.className = mode === "fullscreen" ? "full" : ""; answer({ mode }); post({ method: "ui/notifications/host-context-changed", params: context() }); }
+});
+</script>

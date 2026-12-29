@@ -1,0 +1,1368 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Core Browser">
+<meta name="theme-color" content="#e9e8e5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAMAAAAKE/YAAAAAwFBMVEX////19fXx8fHw8PDv7+/t7e3s7Ozr6+vq6urp6enAwMCenp56enpwcHBsbGxpaWlnZ2dmZmZjY2NgYGBdXV1bW1tYWFhUVFRQUFBMTExKSkpJSUlISEhHR0dGRkZFRUVERERDQ0NCQkJBQUFAQEA/Pz8+Pj48PDw5OTk2NjY0NDQyMjIwMDAuLi4sLCwpKSknJyclJSUjIyMiIiIhISEgICAfHx8eHh4dHR0cHBwbGxsaGhoZGRkYGBgXFxcWFhb8PARwAAAKLElEQVR42tWcCVfbOBSFX0ocx5JD4uxOQlaSKUMpDEzb6UL7///VPC3eZdkmCufoviM7hZ7wcXutjSJYLhYL2xosLKSG5cK+gqWFgtXSvoIVXm1rYCEzQlsouFnZV3BjoayFXsvX1txhfWNfwdpCwWZtX4GFzBvYbOQri+4M2jrBdmNfwRa12QrZcgf52qoGWwsFu619BTsLBXu82NZgZyE1Om1fwd5CwWFvX4GFzAc7nT5YKLg92Fdwi1fbGkLbJzuhj7f2FRwtFEKfjk3afOhTo/KH86YMwK8n+Sf9/Tjyide5gDzij27rc5zgdKxbPulcUKRXnwRONTW8KDLHHtZlqQtNxRs77asPZnQlCtVuOw5/c5cahd4Jm50PBhUxCwlssjUHHRLjyIw3xYx+c2wSmoIWPstceOQMKXo8/KiXMpvs6kD/daoszsyJHUL9UvVYaXXNKlafFZdPXW42p67mQehK0TgaxNepV6XrrPop+SSmptVE1dCjyOc2PQf5uleO3O8P+rQjqN3OxAA0C0ebhZlezOf+AOV7ItcuOR/6Gr93Fg6Hms+y8BhrEGAJarfj9s+FPhHX5eGgl/GYmzwIuKiDAXHdaqvhI140bYhv4pQ9g72GWe7nkIXHgnmIjXCrXXekZ0Kn9dQU34OFoywZfgVx1ud+CnogbQ6kz0jdc4XVtMJJdFpbMh3kIlkOeJYFMdZwSFgHwvKhp4KPWm26Ih30/Cwroiw9ZtBClM2eXLe70VNVQAf4j4X9nXuZ/iLlsVDQ5dDu8CzoHr7DVTEdNZizJmeZsx4nzMMREdC9s6B9BXSvIXM/y5x69oIUL2ceIjR7Ev2zoGXnQcxmOQiU0KPRiJqHNtRfBIUso8cjxhxBU5NOnzu/CMo9FjIO3fPPzUUJcsLcEPpOfY+hm4999ZhHGeYE+k7HBXcfdRVBvz3Lg1pZFhrH0HoquNMqhjaVi5IsC+bxOIbWqgZ0q9VSrmapKKMi+MWMQANAq3oPo4HarNRq4Rd7F2hjxO8IfdVQbZ3eAfqqkct6j98P2qDH7wRtMsvGobEXqtiPe/cu7+87XRUHl7fN40aFsW/MxhKuiSjUdELbDh9c9FTwt1YF6PPnRHLsS2kiNZ1OEdrh0FrBPV7KWxa6eg8j3g0IMjOiUo9TxIx5Sp0IWscF2s/eS2haMY9jexhByudh+TwuxcypJTH3OQ2t40KndZU4bSLL4xzxZBy7LJhjaD0V3GsVO32BLE9SWY4UQ2tVE9pIf6H1mGl2Mej8HkbN+X3W5HH66UuYZwahr6jW5+TZC8pWJBmfJ1GvnPYZiWeXcfptWVb3ypksM2qmmtCf7nVF3S77wRNtmOWRvr+YFrI8E8wcuut2qZ4KPuG1vNFutyuhFVlOPM5mWfn0cZPVWU7Ene52qY7p/hNC6xRB183FqEYuCk9fDhq/JNVTvQXaaJZns4tDq7McUOI5rZbjETqsn+VZzuVLQSs9viZs6i7VIoOCx8qxr8B7CehBbh4XP3s0hcyxab3+oqC5cegy5r4HBZGgxtg3U1HPjUKX9cu+ghnA6yl8nuqyzIlnc8PQ6v7i2gWluoPy/mKm1pyrJvTDJ11F0Oqxb+hBibxRU4+z0HoqEPeHB/U9hlaOfRRKRRVZnpW4nDAn0A86LuD30paFzs3jeq1y6FYgUlHJjKQJc9ppDReD1igDnR/7CGhE9ENfLstFp3WCzw+68iW0ah43yDDinIpmvotRkywLhTG0ngo+axVDK+YXqURf+aKP86+gWi3PV3jMmMNQQvt6qkbQ2T2MlK9+NFz7UEtUgcyYLwGd3cNI+juSjH2kHrU/y+VCMJuHzq9JnJTR8dhX02qSYw4F8wWczs2Vkw4vSIa+fj1oJ5+L0Dh0m6pWUQl0P9nZqgndTrsca2EQus2gi3tb3SQeydjXLB5hxudFuDAG3UZo1fo69SAmc4y6D2KU5HmKOFxeDDpWusuLhpG6XV4+ywjNtKwJ/fhZV1no7LovNbi0JXWtwcUjfYXHWMtVDK2ngke8lrcMdG7dN8yE1A+yw3hrmppeJB9WPX3cY9RqtYqdftRxIbROCbRiqaqfMKWnRBnocJ6PBSdmzDG0nqoutGp5fa2bYAzT07is08UoS59XN0ah1etrop1dpOZxKehilvl5Yfx8pfXFoFPLvlH5cmuamcYlnyjLBT/1Z72uDf0kX6ruaejoZ1HTZHo/6JQsbEfZqacCesH7i6X0mJ1XtMlBl3OB9rNZp5M9jHhN0usqmfu56XLcE7ZFLhKfmc030ufNeoPQndjpUi54etRVAq3aw8D1iGpBTsa5NUkYh5/kshy5zHzerLcI3eHQeip40ioFXbLlOaUfssgfaGGCH8YDpR+me+Uky+z8HHbeCPtNDw6tVSW0x6F1exjj7AbkRDVTlqMnzXq8Tnm83bCTOxi01/XOhMZ3iKDL912m7PcUWy3XI/6ssFYVz11API8EyXi9yuVCMO+40975Tkvo6aTpHgYfRTK98iJPLHKxZufQ7Ha77X5vxOlrz/OcdpvU2sNQLlWL/XIqyXGWt/yEFAnteddnQU8kdNM9jDA/JypkWZxfFeWCndrBTjkgnY6LX3JyFvRSQHuTszwOU2PfTa6/2Ipc7PeHw2G/9wT0+izoz/gOnbYj58uzmsw54nAZM4uz+tbijLAC822fP4ee93gW9BM+9OyXC6jZLIsjwqIsS+bD4VZ0Hh6tgIJ/nrTls3w4jjdsnuVFaZbFCWHpLLOzJI63C5kOX8+E0Hod8D1cpKYGPE5MznvMTzg4HqXR3scKKHjGi64RYbXjK34WpdzZimZEil6ZJVl4vN2y04nwyUOPD+jx7e3peOy5wmhSxQT/VPyNubTa65Xv30fUYZqanRW9Qp9v0Gd2TuYm3WNs2XlKe3aWCztl5Bapj6eJJ41eVTGh0xVFWQeSp357lsXpYNksH9Hn04gxM6NpFRFCV2nnyYB0/XPGvsjkQpb5ORKnkx8xe6dKpGroZz+idsiw2uNleX9R5jEiz/lvTHNm/9kENA+IoPZoLzcnmof5PQzV05fpL3Z8HGFnzxyR+sSSQb2YmT6bgX5kPQjPNeM2/l9ko+M3ODN5NgT9fMepu84bVevMCbfLme9rQb8816hHnhDe9TXkZVUNLJE9+liHBqG5nl8q7vxpRLfdTkPmSmCUIMZnsJqDXyV0tULiXVgkrMtSG/rlZXRRbDKqTwL/vtSu5zm9EDeh8wYcCN1Mm3G/5xtVrz/eNYSAL//aV2Ah8xc7nf5ioeDrF/sKvnz9Kl/bcwf+2rLGoK0TfPtqX8E3CwX/4cW2Bt8spEan7Sv4z0LBd7x852XPHeQrqwosZMZ4WCj48d2+gh94ta0htH2yE/rnD/sKflooCf3rp013kK+savDrp30FvywUvP6yr8BC5ld4fcWrZY1BWyf4/WpfwW8LFUG/2nSH33/kHy26w5/f9hX8sVD/A+YiWeO3DmjvAAAAAElFTkSuQmCC">
+<title>Core Browser</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'><rect width='180' height='180' rx='42' fill='%23262626'/><g fill='none' stroke='white' stroke-width='11' stroke-linecap='round' stroke-linejoin='round'><rect x='34' y='42' width='112' height='96' rx='16'/><path d='M34 70h112M85 104h29v0M106 104v11'/><circle cx='74' cy='104' r='11'/></g></svg>">
+<style>
+:root{color-scheme:light dark;--back:#e9e8e5;--light:#fbfaf8;--ink:#1f1f1e;--soft:#5e5d5a;--line:#0000001a;--fill:#0000000f;--on:#fff;--red:#c0271b;
+  --glass:#ffffffb8;--panel:#fffffff0;--sheet:#f6f5f3d9;--rim:#ffffffe6;--edge:#00000014;--lift:0 10px 30px -10px #0000002e,0 1px 3px #0000000f;--glow:.28;--dim:#0000003d}
+@media (prefers-color-scheme:dark){:root{--back:#000;--light:#242424;--ink:#ededed;--soft:#a7a7a3;--line:#ffffff17;--fill:#ffffff17;--on:#111;--red:#f28b82;
+  --glass:#3b3b3b6b;--panel:#2a2a2a8c;--sheet:#262626c7;--rim:#ffffff26;--edge:#0000;--lift:0 12px 32px -8px #000000a6,0 1px 2px #0000002e;--glow:.34;--dim:#0000008c}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--back);color:var(--ink);font:17px/1.3 -apple-system,system-ui,sans-serif;overscroll-behavior:none;caret-color:var(--ink)}
+::selection{background:color-mix(in srgb,var(--ink) 25%,#0000)}
+button,.button{font:inherit;color:inherit;background:none;border:0;padding:0;min-width:44px;min-height:44px;border-radius:22px;cursor:pointer;display:grid;place-items:center;touch-action:manipulation;text-decoration:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+button:active,.button:active{opacity:.6}
+button:disabled{opacity:.4}
+:is(button,a,input,select):focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.list :is(button,a,input,select):focus-visible{outline-offset:-2px}.item input:focus-visible{outline:0}
+svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+[hidden]{display:none!important}
+h1{font-size:34px;line-height:1.15;letter-spacing:-.02em;margin:0;flex:1}
+h2{font-size:20px;margin:0 4px;overflow-wrap:anywhere}
+h3{font-size:20px;letter-spacing:-.01em;margin:34px auto 12px;padding:0 4px}
+p{margin:0;overflow-wrap:anywhere;unicode-bidi:plaintext}
+small{color:var(--soft);font-size:14px}
+.red{color:var(--red)}
+/* Safari takes no variables in -webkit-backdrop-filter. The brightness keeps the words readable whatever page is behind. */
+.glass{background:var(--glass);-webkit-backdrop-filter:blur(18px) saturate(190%) brightness(1.15);backdrop-filter:blur(18px) saturate(190%) brightness(1.15);box-shadow:inset 0 0 0 1px var(--rim),0 0 0 .5px var(--edge),var(--lift)}
+@media (prefers-color-scheme:dark){.glass{-webkit-backdrop-filter:blur(18px) saturate(190%) brightness(.45);backdrop-filter:blur(18px) saturate(190%) brightness(.45)}}
+.solid,.gray{border-radius:25px;min-height:50px;padding:0 20px;font-weight:600}
+.solid{background:var(--ink);color:var(--on)}.solid.red{background:var(--red)}
+.gray{background:var(--fill)}
+#app{position:fixed;left:0;right:0;top:0;height:100%;display:flex;flex-direction:column;background:radial-gradient(130% 70% at 50% -12%,var(--light),#0000) var(--back);padding:env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left)}
+main{flex:1;overflow:auto;overscroll-behavior:contain;padding:12px 16px calc(112px + env(safe-area-inset-bottom))}
+main>*{max-width:680px;margin-inline:auto}
+main.browsers>*{max-width:1200px}
+header{display:flex;align-items:center;gap:10px;min-height:46px;margin:6px auto 20px;padding:0 4px}
+header .glass{display:flex;align-items:center;gap:7px;padding:0 18px;font-weight:600;font-size:16px;height:46px}
+header .glass{white-space:nowrap}header .glass svg{width:20px;height:20px;stroke-width:2.2;margin-left:-3px}
+@media (max-width:500px){header .brief{font-size:0;gap:0;padding:0;width:46px;justify-content:center}header .brief svg{width:23px;height:23px;margin:0}}
+.empty{color:var(--soft);text-align:center;padding:22vh 0}
+.banner{display:flex;align-items:center;gap:8px;background:var(--panel);box-shadow:inset 0 0 0 1px var(--rim);border-radius:26px;padding:8px 8px 8px 20px;margin-bottom:16px;font-weight:600}
+.banner p{flex:1}.banner button{min-height:44px}
+/* Sections: one bar of glass over the page, at the thumb on a phone and at the top on a computer. */
+nav{position:absolute;z-index:1;left:0;right:0;bottom:max(14px,calc(env(safe-area-inset-bottom) - 6px));width:min(calc(100% - 32px),400px);margin:auto;display:flex;padding:4px;border-radius:33px}
+nav.lens{backdrop-filter:blur(5px) saturate(190%) brightness(1.12) url(#lens)}
+@media (prefers-color-scheme:dark){nav.lens{backdrop-filter:blur(5px) saturate(190%) brightness(.4) url(#lens)}}
+nav::before{content:"";position:absolute;left:0;top:4px;bottom:4px;width:var(--wide,0);transform:translateX(var(--at,0));border-radius:29px;background:var(--fill);box-shadow:inset 0 0 0 1px var(--line);transition:transform .38s cubic-bezier(.3,1.25,.4,1),width .38s cubic-bezier(.3,1.25,.4,1)}
+nav button{flex:1;height:58px;border-radius:29px;color:color-mix(in srgb,var(--ink) 80%,#0000);font-size:11px;font-weight:600;gap:1px;align-content:center;position:relative;transition:color .2s}
+nav button[aria-current=page]{color:var(--ink)}
+nav b{position:absolute;top:5px;left:calc(50% + 6px);background:var(--ink);color:var(--on);border-radius:10px;min-width:20px;padding:0 6px;font:700 12px/20px system-ui;text-align:center}
+@media (min-width:800px){
+  #app{padding-bottom:env(safe-area-inset-bottom)}
+  nav{top:calc(14px + env(safe-area-inset-top));bottom:auto;width:fit-content;border-radius:27px}
+  nav button{flex:none;height:46px;display:flex;align-items:center;gap:8px;padding:0 20px 0 16px;font-size:15px}
+  nav svg{width:21px;height:21px}
+  nav b{position:static;margin-left:2px}
+  main{padding:96px 32px 48px}
+}
+/* The open browsers, each with its page as it is now. */
+.windows{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:26px 24px;isolation:isolate}
+.window{position:relative;min-width:0}
+.window>button:first-child{place-items:stretch;width:100%;text-align:left;border-radius:20px}
+.window>button:first-child:active{opacity:1}
+.glance{position:relative;display:block;aspect-ratio:16/10;transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.glance>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:left top;border-radius:20px}
+.glance .glow{z-index:-1;filter:blur(30px) saturate(160%);opacity:var(--glow);transform:translateY(10px)}
+.glance::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:20px;background:var(--panel)}
+.glance::after{content:"";position:absolute;inset:0;border-radius:20px;box-shadow:inset 0 0 0 1px var(--rim),0 0 0 .5px var(--edge)}
+.glance>span{position:absolute;inset:0;display:grid;place-items:center;color:var(--soft);font-size:15px}
+.window .words{padding:12px 4px 0;gap:1px}.window .words>span{font-weight:600}
+/* Over a page the glass darkens what is behind it, so white stays readable on a white page. */
+.over{background:#19191966;-webkit-backdrop-filter:blur(8px) saturate(140%) brightness(.7);backdrop-filter:blur(8px) saturate(140%) brightness(.7);box-shadow:inset 0 0 0 1px #ffffff2e;color:#fff}
+.glance .tag{inset:auto auto 10px 10px;display:block;border-radius:15px;padding:0 12px;font-size:13px;font-weight:600;line-height:30px;color:#fff}
+.glance .held{background:var(--ink);color:var(--on)}
+.window>button+button{position:absolute;right:4px;top:4px}
+.window>button+button span{width:32px;height:32px;border-radius:50%;display:grid;place-items:center}.window>button+button svg{width:19px;height:19px;stroke-width:2.4}
+@media (hover:hover){.window:hover .glance{transform:scale(1.015)}.gray:hover,.tile:hover{background:var(--line)}.list button:hover{background:var(--fill)}nav button:hover{color:var(--ink)}}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,164px),1fr));gap:10px}
+.tile{width:100%;display:flex;align-items:center;gap:8px;min-height:54px;padding:0 18px;border-radius:18px;background:var(--panel);box-shadow:inset 0 0 0 1px var(--rim);text-align:left;font-size:16px}
+.tile svg{width:20px;height:20px;margin-left:-3px}
+.list{background:var(--panel);box-shadow:inset 0 0 0 1px var(--rim);border-radius:24px;overflow:hidden}
+.list .item{display:flex;align-items:center;border-top:1px solid var(--line);min-height:56px}.list .item:first-child{border-top:0}
+.list .item>:is(button,a){border-radius:0}
+.list .item>:is(button,a):first-child{flex:1;min-width:0;min-height:56px;padding:8px 18px;display:flex;align-items:center;gap:14px;text-align:left}
+.list .item>button+button{padding:0 16px;color:var(--soft);min-height:56px}
+.list .item>button+button svg{width:20px}
+.words{display:grid;min-width:0;flex:1}
+.words>*{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;unicode-bidi:plaintext}
+.now{font-weight:600}
+.item label{width:112px;padding-left:18px;flex:none}
+.item :is(input,select){flex:1;min-width:0;height:56px;border:0;background:none;color:inherit;font:inherit;padding:0 16px 0 8px;border-radius:0;appearance:none;-webkit-appearance:none}
+.item input::placeholder{color:var(--soft)}
+.item label.check{flex:1;width:auto;min-height:56px;padding-right:16px;display:flex;align-items:center;justify-content:space-between}
+.item .check input{flex:none;width:52px;height:32px;padding:0;border-radius:16px;background:var(--line);transition:background .2s;cursor:pointer}
+.item .check input::before{content:"";display:block;width:26px;height:26px;margin:3px;border-radius:50%;background:#fff;box-shadow:0 1px 4px #0005;transition:transform .25s cubic-bezier(.3,1.25,.4,1),background .2s}
+.item .check input:checked{background:var(--ink)}.item .check input:checked::before{transform:translateX(20px);background:var(--on)}
+.hidden-text{-webkit-text-security:disc}
+.card{background:var(--panel);box-shadow:inset 0 0 0 1px var(--rim),var(--lift);border-radius:30px;padding:8px;margin-bottom:16px}
+.card img{display:block;width:100%;max-height:min(230px,24dvh);object-fit:cover;object-position:top;border-radius:22px;background:var(--fill)}
+.card .in{padding:14px 10px 10px;display:grid;gap:10px}
+.card h2{margin:0}
+.card.linked{box-shadow:0 0 0 2px var(--ink)}
+.site{display:flex;gap:10px;font-weight:600}.site span{flex:1;overflow-wrap:anywhere}.site small{font-weight:400;line-height:22px}
+.row{display:flex;gap:10px}.row>*{flex:1;padding:0 8px}
+.choices{display:grid;gap:10px;margin-top:4px}
+.card form{display:grid;gap:14px;margin-top:4px}.card form p{margin:0 4px}.want{display:grid;gap:8px}.want h3{margin:4px 4px 0;font-size:16px;letter-spacing:0}.want>small{margin:0 18px}.card .list{background:var(--fill);box-shadow:none}
+.kept{flex:1;min-width:0;padding:0 16px 0 8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* The browser being watched */
+#body{flex:1;position:relative;min-height:0;display:flex;flex-direction:column}
+#viewer{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;background:var(--back)}
+#app:has(#viewer:not([hidden])){background:var(--back)}
+#ask,#hand{display:flex;align-items:center;gap:6px;padding:0 10px 0 18px;flex:none}
+#ask{padding-block:8px}
+#ask p{flex:1;font-weight:600}
+#ask button{font-weight:600;padding:0 18px;min-height:44px}
+#hand{height:44px;font-size:15px;color:var(--soft)}
+#hand p{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#hand button{color:var(--ink);padding:0 10px;font-weight:600}
+#hand.held{background:var(--ink);color:var(--on);font-weight:600}#hand.held button{color:inherit;text-decoration:underline;text-underline-offset:3px}
+#stage{flex:1;position:relative;overflow:hidden;background:var(--back);touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#screen{position:absolute;left:0;top:0;transform-origin:0 0;background:#fff}
+#spot{position:absolute;width:56px;height:56px;margin:-28px;border:3px solid #fff;box-shadow:0 0 0 1.5px #0007,inset 0 0 0 1.5px #0007;border-radius:50%;pointer-events:none}
+#note{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:14px;background:var(--back);color:var(--soft);text-align:center;padding:24px}
+#menu{position:absolute;display:flex;border-radius:24px;padding:0 6px;white-space:nowrap}
+#menu button{padding:0 14px;min-height:46px;font-size:16px}
+/* The boxes that open the phone's keyboard. What is typed shows in the page itself. */
+.keys{position:absolute;left:0;top:20%;width:100%;height:40px;border:0;padding:0;margin:0;font-size:17px;opacity:0;pointer-events:none;caret-color:transparent}
+/* A phone has two rows at the thumb: the address, and the buttons. */
+#bar{display:grid;grid-template-columns:repeat(5,1fr);gap:2px 4px;padding:8px 12px max(4px,calc(env(safe-area-inset-bottom) - 10px));flex:none}
+#bar>button{height:44px;border-radius:22px}
+#address{grid-column:1/-1;grid-row:1;position:relative;display:flex;align-items:center;min-width:0;height:46px;border-radius:23px;background:var(--fill);box-shadow:inset 0 0 0 1px var(--line)}
+#place{flex:1;min-width:0;height:100%;display:block;padding:0 16px;text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#place span{color:var(--soft)}
+#url,#star,#who,#marks{display:none}
+#count{border:2px solid currentColor;border-radius:7px;min-width:24px;height:24px;padding:0 4px;font:600 13px/20px system-ui;text-align:center}
+.on svg{fill:currentColor}
+/* A site's own icon, and a profile's. */
+.mark{width:20px;height:20px;border-radius:5px;flex:none;object-fit:contain;display:block}svg.mark{color:var(--soft);border-radius:0}
+.face{width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--on);display:grid;place-items:center;font:600 13px/1 system-ui;flex:none}
+.face svg{width:16px;height:16px;stroke-width:2;margin:0}
+/* A computer has Chrome's rows at the top: tabs, the address with its buttons, and favorites. */
+#top{flex:none;position:relative;z-index:3;padding:6px 10px 0;font-size:13px}
+#top button{min-width:0;min-height:0}
+#tabs{display:flex;align-items:center;gap:4px;min-width:0}
+/* Opens over what is there, so nothing moves. */
+.drop{position:absolute;overflow:auto;overscroll-behavior:contain;padding:6px;border-radius:20px;background:var(--sheet);-webkit-backdrop-filter:blur(30px) saturate(190%);backdrop-filter:blur(30px) saturate(190%);box-shadow:inset 0 0 0 1px var(--rim),0 0 0 .5px var(--edge),0 18px 50px -14px #0009}
+.drop button{width:100%;min-height:48px!important;display:flex;align-items:center;gap:12px;padding:6px 12px;border-radius:14px;text-align:left;font-size:15px}.drop small{font-size:13px}
+.drop button.now{background:var(--fill)}.drop b{font-size:13px;color:var(--red)}
+#agents{right:10px;top:44px;width:min(380px,calc(100vw - 20px));max-height:min(480px,70vh)}
+#offer{z-index:1;max-height:244px;touch-action:pan-y}
+#tabs>button{height:34px;border-radius:17px;padding:0 8px;flex:none;position:relative;display:flex;align-items:center;gap:6px}
+#top svg{width:18px;height:18px}
+#home b,#fold b{background:var(--ink);color:var(--on);border-radius:9px;min-width:18px;padding:0 5px;font:700 11px/18px system-ui;text-align:center}
+#fold{margin-left:auto;font-weight:600;padding:0 10px!important}#fold b{background:var(--fill);color:inherit}#fold svg{transition:rotate .2s}#fold[aria-expanded=true] svg{rotate:180deg}
+#mine{display:flex;min-width:0;gap:2px}
+.tab{display:flex;align-items:center;width:210px;flex:0 1 auto;min-width:52px;height:36px;border-radius:12px 12px 0 0;position:relative}
+.tab>button:first-child{flex:1;min-width:0;height:100%;display:flex;align-items:center;gap:8px;padding:0 4px 0 12px;border-radius:inherit}
+.tab span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;unicode-bidi:plaintext}
+.tab>button+button{width:22px;height:22px;border-radius:50%;margin-right:8px;flex:none;opacity:.7}.tab>button+button svg{width:15px;height:15px}
+.tab .mark{width:16px;height:16px;border-radius:3px}.tab .face{width:16px;height:16px;font-size:9px}.tab .face svg{width:11px;height:11px}
+.tab.now{background:var(--fill)}
+body.mouse #bar{display:flex;gap:4px;padding:6px 10px;order:-3;background:var(--fill)}
+body.mouse #bar>button{width:34px;min-width:34px;height:34px;min-height:0;border-radius:17px}
+body.mouse #bar svg{width:20px;height:20px}
+body.mouse #all{display:none}body.mouse #who{display:grid}
+body.mouse #address{flex:1;height:36px;margin:0 6px;border-radius:18px;background:var(--back);font-size:14px}
+body.mouse #place{text-align:left;min-height:0;cursor:text}
+body.mouse #star{display:grid;width:32px;min-width:0;min-height:0;height:32px;margin-right:2px;border-radius:16px}body.mouse #star svg{width:18px;height:18px}
+body.mouse #url{border:0;background:none;color:inherit;font:inherit;flex:1;min-width:0;height:100%;padding:0 16px;outline:0}
+body.mouse .editing #url{display:block}body.mouse .editing #place{display:none}
+body.mouse .editing{box-shadow:0 0 0 2px var(--ink)}
+body.mouse #marks{display:flex;order:-2;gap:2px;padding:0 10px 6px;background:var(--fill);font-size:13px;overflow:hidden;flex:none}
+#marks:empty,body.plain #marks{display:none!important}
+#marks button{display:flex;align-items:center;gap:7px;min-height:0;min-width:0;height:28px;padding:0 10px;border-radius:14px;flex:none;max-width:170px}#marks span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#marks .mark{width:16px;height:16px;border-radius:3px}
+body.mouse #hand{height:34px;padding:0 6px 0 14px;border-radius:17px;font-size:13px;gap:2px;margin:0 2px;background:var(--fill)}body.mouse #hand button{min-height:0;height:30px}
+body.mouse #hand.held{background:var(--ink)}
+body.mouse #ask{margin:10px 12px 0;border-radius:22px;background:var(--fill)}
+body.mouse #viewer.new :is(#hand,#star){display:none}
+@media (hover:hover){#top button:hover,#bar>button:hover:enabled,#star:hover,#marks button:hover,.drop button:hover{background:var(--line)}.tab:not(.now):hover{background:var(--line)}}
+/* A new tab: where to go, and in which profile. */
+#start{flex:1;overflow:auto;padding:28px 16px;display:grid;align-content:start;gap:28px}
+body.mouse #start{align-content:safe center;padding-bottom:12vh}
+#viewer.new #stage,body:not(.mouse) #viewer.new #address{display:none}
+#start>*{width:100%;max-width:640px;margin-inline:auto}
+#search{width:100%;height:54px;border:0;border-radius:27px;background:var(--panel);box-shadow:inset 0 0 0 1px var(--rim),var(--lift);color:inherit;font:inherit;padding:0 22px;outline:0}
+#hunt{display:block;width:100%;height:48px;margin-bottom:12px;border:0;border-radius:24px;background:var(--panel);box-shadow:inset 0 0 0 1px var(--rim);color:inherit;font:inherit;padding:0 20px;outline:0;appearance:none;-webkit-appearance:none}
+#hunt::-webkit-search-cancel-button{filter:grayscale(1)}
+#search::placeholder,#hunt::placeholder,#url::placeholder,#seek::placeholder{color:var(--soft)}
+.places{display:grid;grid-template-columns:repeat(auto-fill,minmax(76px,1fr));gap:14px 6px}
+.places button{gap:8px;padding:6px 2px;font-size:13px;width:100%;position:relative;border-radius:18px;align-content:start}
+.places button>span:last-child{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.places .plate{width:56px;height:56px;border-radius:17px;background:var(--panel);box-shadow:inset 0 0 0 1px var(--rim),0 0 0 .5px var(--edge);display:grid;place-items:center}
+.places .mark{width:32px;height:32px;border-radius:7px}
+.places .cross{position:absolute;right:4px;top:0;width:24px;height:24px;border-radius:50%;background:var(--ink);color:var(--on);display:grid;place-items:center}.places .cross svg{width:14px;height:14px;stroke-width:2.6}
+.whose{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.whose button{display:flex;align-items:center;gap:8px;height:44px;padding:0 16px 0 9px;border-radius:22px;background:var(--fill);font-size:15px}
+.whose button[aria-pressed=true]{background:var(--ink);color:var(--on)}.whose button[aria-pressed=true] .face{background:var(--on);color:var(--ink)}
+.small{display:flex;align-items:center;gap:10px;margin:0 auto 12px;padding:0 4px}.small h3{margin:0;padding:0;flex:1}.small button{font-weight:600;font-size:15px;color:var(--soft);padding:0 8px}
+h3+.places,.small+.places{margin-bottom:8px}
+.fold{width:100%;display:flex;align-items:center;gap:12px;min-height:56px;padding:0 18px;border-radius:20px;background:var(--panel);box-shadow:inset 0 0 0 1px var(--rim);text-align:left;margin-bottom:18px}
+.fold>svg{transition:rotate .2s}.fold[aria-expanded=true]>svg{rotate:180deg}
+.glance>span:first-child{gap:10px;align-content:center;justify-items:center}.glance>span .mark{width:44px;height:44px;border-radius:10px}
+/* What the page can do, as icons. */
+.acts{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.acts :is(button,a){display:grid;justify-items:center;color:inherit;text-decoration:none;line-height:1.2;min-height:72px;border-radius:18px;font-size:12px;gap:4px;align-content:center;text-align:center;background:var(--fill);padding:0 4px}
+.icons{display:grid;grid-template-columns:repeat(8,1fr);gap:6px}.icons button{min-width:0;border-radius:14px;height:44px}.icons button[aria-pressed=true]{background:var(--ink);color:var(--on)}
+.zoom{display:flex;align-items:center;background:var(--fill);border-radius:22px}.zoom span{flex:1;padding-left:18px}.zoom button{padding:0 14px}.zoom button:nth-of-type(2){min-width:64px;font-weight:600}
+#find{position:absolute;z-index:1;right:12px;top:12px;display:flex;align-items:center;border-radius:24px;padding:0 6px 0 18px;max-width:calc(100% - 24px)}
+#find input{border:0;background:none;color:inherit;font:inherit;outline:0;width:170px;min-width:0;height:46px}#find button{min-width:38px}
+@media (min-width:700px){dialog.corner{margin:92px 12px auto auto;max-width:370px}dialog.corner::before{display:none}dialog.corner>*{padding-top:16px}}
+/* While typing, only the address stays, small, as in Safari. */
+body.typing:not(.mouse) :is(#ask,#hand,#bar>button){display:none}
+body.typing:not(.mouse) #bar{padding:0;display:flex}
+body.typing:not(.mouse) #address{flex:1;height:24px;background:none;box-shadow:none;font-size:13px}
+body.typing:not(.mouse) #place{min-height:0}
+/* The arrows above the iPhone keyboard only go to a box that can be touched. */
+.step{display:none;width:8px;height:20px;border:0;padding:0;opacity:0;font-size:17px;caret-color:transparent}
+body.typing:not(.mouse) .step{display:block}
+#before{position:absolute;left:0;bottom:2px}
+dialog{border:0;padding:0 16px 16px;margin:auto auto calc(8px + max(var(--keyboard,0px),env(safe-area-inset-bottom) - 8px));outline:0;width:calc(100% - 16px);max-width:560px;max-height:86dvh;background:var(--sheet);-webkit-backdrop-filter:blur(30px) saturate(190%);backdrop-filter:blur(30px) saturate(190%);box-shadow:inset 0 0 0 1px var(--rim),0 24px 70px -12px #000000a6;color:inherit;border-radius:34px;overflow:auto;overscroll-behavior:contain}
+dialog :is(.list,.card){background:var(--fill);box-shadow:none}
+dialog::before{content:"";display:block;width:36px;height:5px;border-radius:3px;background:var(--soft);opacity:.45;margin:8px auto 14px}
+dialog::backdrop{background:var(--dim)}
+@media (min-width:700px){dialog{margin:auto;max-width:480px}dialog::before{visibility:hidden;margin-bottom:4px}}
+@media (prefers-reduced-motion:no-preference){dialog[open]{animation:up .32s cubic-bezier(.2,.8,.2,1)}@keyframes up{from{transform:translateY(40px) scale(.97);opacity:0}}button:not(.window>*,.list *){transition:scale .2s,background .2s}button:not(.window>*,.list *):active{scale:.96}}
+@media (prefers-reduced-motion:reduce){nav::before,.glance,.item .check input::before{transition:none}}
+@media (prefers-reduced-transparency:reduce){:root{--glass:var(--light);--panel:var(--light);--sheet:var(--light)}.over{background:#191919}}
+dialog>*{display:grid;gap:14px}
+dialog p{margin:0 4px;white-space:pre-wrap}
+dialog p input,dialog .alone{width:100%;height:50px;border:0;border-radius:16px;background:var(--fill);color:inherit;font:inherit;padding:0 16px}
+dialog input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
+.pick{display:flex;background:var(--fill);border-radius:25px;padding:3px}
+.pick button{flex:1;min-height:44px;color:var(--soft)}.pick button[aria-pressed=true]{background:var(--ink);color:var(--on);font-weight:600}
+#toast{position:fixed;inset:auto 16px calc(104px + env(safe-area-inset-bottom));margin:auto;width:fit-content;max-width:min(460px,calc(100vw - 32px));border:0;border-radius:24px;padding:13px 22px;text-align:center}
+#glass{position:absolute;width:0;height:0}
+/* As a card in a chat: one request, on the chat's own background. */
+.chat:root,.chat:root body{background:none;height:auto;font-size:14px}.chat:root small{font-size:12px}.chat:root h2{font-size:16px}
+.chat:root:not(.live),.chat:root:not(.live) body{overflow:visible;overscroll-behavior:auto}.chat:root:not(.live){overflow-y:auto} /* A form taller than the chat allows is moved with a finger. */
+.chat:root main :is(button,.button){min-height:36px;padding:0 14px}.chat:root .tv>button{padding:0}.chat:root :is(input,select){font-size:16px} /* A smaller one makes an iPhone zoom in. */
+.chat:root #app{position:relative;height:auto;display:block;background:none;padding:0}
+.chat:root :is(#top,#bar,nav,main>header),.chat:root:not(.session) #hand,.chat:root:is(.full,:not(.grows)) .grow{display:none!important}
+.chat:root main{padding:0;overflow:visible}.chat:root article.card{margin:0;border-radius:0;background:none;box-shadow:none;max-width:none}
+.chat:root .want h3{font-size:14px}.chat:root .want :is(.item,input,select){height:46px;min-height:0}.chat:root .want .item>button:first-child{min-height:46px;padding-block:4px}
+.chat:root.session #ask .grow{display:none}.chat:root article.card img{max-height:120px;object-fit:cover;object-position:top}
+.chat:root.live,.chat:root.live body{height:100%}.chat:root.live #app{position:fixed;height:100%;display:flex}
+.chat:root #viewer{background:none}.chat:root #ask{padding:6px 8px 6px 14px;gap:4px;margin:0;border-radius:0;background:none;font-size:14px}
+.chat:root #ask button{min-height:36px;padding:0 14px}.chat:root .grow{padding:0;min-width:36px}.grow svg{width:19px;height:19px}
+.chat:root #hand{height:48px;margin:0;border-radius:0;padding:0 8px 0 14px;font-size:14px;background:none}.chat:root #hand button{min-height:36px;height:36px;padding:0 10px}.chat:root #hand.held{background:var(--ink)}
+/* One session: pictures of what its agent does, and his own hands on it after the PIN. */
+.tv{display:flex;flex-direction:column}
+.tv>button{display:grid;place-items:center;width:100%;min-height:140px;padding:0;border-radius:0;background:var(--fill);color:var(--soft);overflow:hidden;cursor:zoom-in}.full .tv>button{flex:1;min-height:0;cursor:default}
+.tv img{display:block;max-width:100%;max-height:var(--most,440px);min-height:0}.full .tv img{width:100%;height:100%;max-height:none;object-fit:contain}.tv [hidden]{display:none}
+.tv .ended{gap:4px;padding:8px 8px 8px 14px}.tv .ended>.words{flex:1;min-width:0}.tv .ended button{font-weight:600}
+.tv #pin{width:112px;height:36px;padding:0 8px;font-size:16px;letter-spacing:.2em}.tv .choices{padding:4px 14px 12px;margin:0}
+.tv.asks img{max-height:calc(var(--most,440px) - 66px)}
+.past img{opacity:.5;align-self:center}
+.chat:root.full .tv{height:100dvh}.chat:root.full .past{height:auto}.chat:root main>*{max-width:none;margin:0}
+.chat:root #toast{bottom:12px}
+#pin{width:100%;height:50px;border:0;outline:0;padding:0 20px;color:inherit;font:inherit;border-radius:25px;background:var(--fill);text-align:center;font-size:18px;letter-spacing:.3em}#pin::placeholder{letter-spacing:0}
+.ended{display:flex;align-items:center;gap:12px;padding:8px 8px 8px 14px}.ended p{flex:1;margin:0}.ended button{font-weight:600}
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="top" hidden>
+    <div id="tabs">
+      <button id="home" aria-label="All browsers"><svg viewBox="0 0 24 24"><path d="M5.5 4.5h4v4h-4zM14.5 4.5h4v4h-4zM5.5 14.5h4v4h-4zM14.5 14.5h4v4h-4z"/></svg></button>
+      <div id="mine"></div>
+      <button id="plus" aria-label="New tab"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button>
+      <button id="fold" aria-controls="agents"></button>
+    </div>
+    <div id="agents" class="drop" role="group" aria-label="Agents" hidden></div>
+  </div>
+  <div id="body">
+  <main id="main"></main>
+  <section id="viewer" aria-label="Browser" hidden>
+    <input id="before" class="step" aria-hidden="true">
+    <div id="ask" hidden><p></p><button id="cant" class="gray">Can't</button><button id="done" class="solid">Done</button><button id="answer" class="solid">Answer</button></div>
+    <div id="hand"><p></p><button id="take">Take control</button><button id="give">Give back</button></div>
+    <div id="start" hidden></div>
+    <div id="stage">
+      <canvas id="screen" aria-label="Page"></canvas>
+      <input id="words" class="keys" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Type into the page">
+      <input id="secret" class="keys" type="password" autocomplete="current-password" disabled aria-label="Type a password into the page">
+      <div id="spot" hidden></div>
+      <form id="find" class="glass" hidden><input id="seek" aria-label="Find on page" placeholder="Find on page" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><small></small><button type="button" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M7 14l5-5 5 5"/></svg></button><button aria-label="Next"><svg viewBox="0 0 24 24"><path d="M7 10l5 5 5-5"/></svg></button><button type="button" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7L7 17"/></svg></button></form>
+      <div id="offer" class="drop" role="group" aria-label="Logins" hidden></div>
+      <div id="menu" class="over" hidden><button id="copy">Copy</button><button id="paste">Paste</button><button id="every">Select All</button></div>
+      <div id="note"><span>Opening</span><button id="retry" class="solid" hidden></button></div>
+    </div>
+    <div id="bar">
+      <button id="back" aria-label="Back"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button id="forward" aria-label="Forward"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+      <button id="reload" aria-label="Reload"><svg viewBox="0 0 24 24"><path d="M19.5 12a7.5 7.5 0 11-2.3-5.4L20 9M20 4v5h-5"/></svg></button>
+      <div id="address"><button id="place">New tab</button><input id="url" aria-label="Address" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Search or enter an address"><button id="star" aria-label="Favorite"><svg viewBox="0 0 24 24"><path d="M12 4l2.5 5.2 5.7.8-4.1 4 1 5.7L12 17l-5.1 2.7 1-5.7-4.1-4 5.7-.8z"/></svg></button></div>
+      <button id="who" aria-label="Profile"></button>
+      <button id="more" aria-label="More"><svg viewBox="0 0 24 24"><path d="M5.5 12h.01M12 12h.01M18.5 12h.01" stroke-width="3.2"/></svg></button>
+      <button id="all" aria-label="All browsers"><span id="count">0</span></button>
+      <input id="after" class="step" aria-hidden="true">
+    </div>
+    <div id="marks" aria-label="Favorites"></div>
+  </section>
+  <nav id="nav" class="glass" aria-label="Sections"></nav>
+  </div>
+</div>
+<svg id="glass" aria-hidden="true"></svg>
+<dialog id="sheet" autofocus></dialog>
+<div id="toast" class="over" popover="manual" role="status"></div>
+<script>
+// CARD is set when this page is a card with one request in an agent's chat (connect.py). A card keeps nothing.
+const CARD = window.CARD || "", OWN = window.KEY || "", kept = CARD ? {} : localStorage;
+const $ = (id) => document.getElementById(id), main = $("main"), stage = $("stage"), screen_ = $("screen"), sheet = $("sheet"), pen = screen_.getContext("2d");
+const mouse = matchMedia("(pointer:fine)").matches, WIDE = 1100, EMPTY = "\u200b";
+const small = !mouse && Math.min(screen.width, screen.height) < 600; // A phone, which gets the sites made for phones.
+document.body.classList.toggle("mouse", mouse);
+document.body.classList.toggle("plain", kept.plain === "1");
+$("top").hidden = !mouse || !!CARD;
+const el = (tag, more, ...inside) => { const e = Object.assign(document.createElement(tag), more); e.append(...inside.filter((one) => one || one === 0)); return e; };
+const icon = (path) => el("template", { innerHTML: `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${path}"/></svg>` }).content.firstChild;
+const PLUS = "M12 5v14M5 12h14", CHECK = "M5 12.5l4.5 4.5L19 7.5", CROSS = "M7 7l10 10M17 7L7 17", WINDOW = "M5.5 5h13A1.5 1.5 0 0120 6.5v11a1.5 1.5 0 01-1.5 1.5h-13A1.5 1.5 0 014 17.5v-11A1.5 1.5 0 015.5 5zM4 9.5h16", KEY = "M11 12.5L20 4M17 7l2.5 2.5M14.5 9.5L17 12M11.5 16a4 4 0 11-8 0 4 4 0 018 0z", LOCK = "M7 11h10a1.5 1.5 0 011.5 1.5v6A1.5 1.5 0 0117 20H7a1.5 1.5 0 01-1.5-1.5v-6A1.5 1.5 0 017 11zM8.5 11V8a3.5 3.5 0 017 0v3";
+const STAR = "M12 4l2.5 5.2 5.7.8-4.1 4 1 5.7L12 17l-5.1 2.7 1-5.7-4.1-4 5.7-.8z", PENCIL = "M5 19l1-4L16 5l3 3L9 18zM14 7l3 3", CHEVRON = "M7 10l5 5 5-5", GLOBE = "M20 12a8 8 0 11-16 0 8 8 0 0116 0zM4 12h16M12 4c2.5 2.2 3.5 5 3.5 8s-1 5.8-3.5 8c-2.5-2.2-3.5-5-3.5-8S9.5 6.2 12 4z";
+const HIDDEN = "M4 4l16 16M9.6 9.8a3.3 3.3 0 004.6 4.6M6.6 6.9C4.1 8.6 2.8 12 2.8 12S6 18.5 12 18.5c1.6 0 3-.4 4.2-1.1M10 5.7a9 9 0 012-.2c6 0 9.2 6.5 9.2 6.5a15 15 0 01-2.3 3.2", PHONE = "M8 3h8a1.5 1.5 0 011.5 1.5v15A1.5 1.5 0 0116 21H8a1.5 1.5 0 01-1.5-1.5v-15A1.5 1.5 0 018 3zM11 18h2", COMPUTER = "M4.5 4h15a2 2 0 012 2v9a2 2 0 01-2 2h-15a2 2 0 01-2-2V6a2 2 0 012-2zM8.5 21h7M12 17v4";
+const ICONS = { // What a profile can look like. The server knows the names.
+  person: "M16 8a4 4 0 11-8 0 4 4 0 018 0zM4.5 20a7.5 7.5 0 0115 0", home: "M4 11l8-7 8 7M6 9.5V20h12V9.5M10 20v-5h4v5",
+  work: "M5 8h14a1.5 1.5 0 011.5 1.5v9A1.5 1.5 0 0119 20H5a1.5 1.5 0 01-1.5-1.5v-9A1.5 1.5 0 015 8zM9 8V5.5A1.5 1.5 0 0110.5 4h3A1.5 1.5 0 0115 5.5V8M3.5 13h17", bag: "M6 8h12l1 12H5zM9 8V7a3 3 0 016 0v1",
+  camera: "M4.5 7.5H8L9.5 5h5L16 7.5h3.5A1.5 1.5 0 0121 9v9a1.5 1.5 0 01-1.5 1.5h-15A1.5 1.5 0 013 18V9a1.5 1.5 0 011.5-1.5zM15.5 13a3.5 3.5 0 11-7 0 3.5 3.5 0 017 0z", film: "M5.5 4.5h13A1.5 1.5 0 0120 6v12a1.5 1.5 0 01-1.5 1.5h-13A1.5 1.5 0 014 18V6a1.5 1.5 0 011.5-1.5zM8 4.5v15M16 4.5v15M4 9h4M4 15h4M16 9h4M16 15h4",
+  music: "M9 18V6l10-2v12M9 18a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zM19 16a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0z", game: "M8 8h8a5 5 0 015 5v1.5a3 3 0 01-5.4 1.8L15 15H9l-.6 1.3A3 3 0 013 14.5V13a5 5 0 015-5zM7.5 10.5v3M6 12h3M15.5 11h.01M17.5 13h.01",
+  book: "M12 6.5C10 5 7.5 4.5 4.5 4.5v13c3 0 5.5.5 7.5 2 2-1.5 4.5-2 7.5-2v-13c-3 0-5.5.5-7.5 2zM12 6.5v13", heart: "M12 19.5S4 15 4 9.3A4.3 4.3 0 0112 7a4.3 4.3 0 018 2.3c0 5.7-8 10.2-8 10.2z",
+  star: STAR, leaf: "M5 19C5 9 10 5 20 4.5 20 14 16 19 9 18M5 19c1-4 4-7 8-9", bolt: "M13 3L5 14h6l-1 7 8-11h-6z", globe: GLOBE, lock: LOCK, test: "M9.5 3.5h5M10.5 3.5v6L5 18.5a1.3 1.3 0 001.2 2h11.6a1.3 1.3 0 001.2-2l-5.5-9v-6M8 14.5h8",
+};
+const SECTIONS = {
+  requests: ["Requests", "M6 9.5a6 6 0 0112 0c0 5 2 6.5 2 6.5H4s2-1.5 2-6.5zM10 19.5a2.2 2.2 0 004 0"],
+  browsers: ["Browsers", WINDOW], logins: ["Logins", KEY], history: ["History", "M20 12a8 8 0 11-16 0 8 8 0 0116 0zM12 7.5V12l3 2"],
+};
+const CLIENTS = { claude: "Claude", codex: "Codex", t3: "T3 Code", "t3-code": "T3 Code", core: "Core" }, client = (name) => CLIENTS[name] || name || "";
+// The site, from the real address. A page chooses its own title, so a title never stands in for it.
+function site(address) {
+  try { const at = new URL(address); return at.protocol === "https:" ? at.host.replace(/^www\./, "") : at.protocol === "http:" ? "http://" + at.host : at.href === "about:blank" ? "New tab" : at.protocol; } catch { return address || "New tab"; }
+}
+// A site's own icon, or a globe while there is none.
+const plain = new Map();
+function markOf(address) {
+  let host = "";
+  try { host = new URL(address).host; } catch {}
+  const globe = () => { const one = icon(address && address !== "about:blank" ? GLOBE : PLUS); one.classList.add("mark"); return one; };
+  if (CARD || !host || performance.now() - (plain.get(host) ?? -1e9) < 60000) return globe();
+  return el("img", { className: "mark", alt: "", draggable: false, src: "icon/" + encodeURIComponent(host), onerror: (e) => { plain.set(host, performance.now()); e.target.replaceWith(globe()); } });
+}
+function face(id) {
+  const one = state?.profiles.find((profile) => profile.id === id);
+  return el("span", { className: "face" }, one ? (ICONS[one.icon] ? icon(ICONS[one.icon]) : one.name.trim()[0]?.toUpperCase()) : icon(HIDDEN));
+}
+const day = (at) => new Date(at * 1000).toLocaleDateString([], { weekday: "long", month: "long", day: "numeric" }), time = (at) => new Date(at * 1000).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+
+// Connection
+let socket, tries = 0, me = "", state = null, section = "", viewing = null, linked = null, asked = 0, watching = false;
+const waiting = new Map();
+const send = (t, more) => { if (socket?.readyState !== 1) return false; socket.send(JSON.stringify({ t, ...more })); return true; };
+// A button's work: answers when the server has done it. A lost connection never repeats it.
+const act = (t, more) => new Promise((done, fail) => { const n = ++asked; waiting.set(n, { done, fail }); if (!send(t, { ...more, n })) { waiting.delete(n); fail(new Error("Not connected.")); } });
+const does = (work, then) => work.then(then, (problem) => say(problem.message));
+let saying;
+function say(text) { const toast = $("toast"); toast.textContent = text; toast.hidePopover?.(); toast.showPopover?.(); clearTimeout(saying); saying = setTimeout(() => toast.hidePopover?.(), 5000); }
+// The next connection starts clean, whatever became of this one.
+function hangUp() {
+  if (!socket) return;
+  socket.onclose = socket.onmessage = socket.onopen = null; socket.close(); socket = null; tries = 0;
+  for (const { done } of waiting.values()) done({});
+  waiting.clear(); watching = false;
+}
+function join(ticket) {
+  if (socket?.readyState < 2) return;
+  if (CARD && !ticket) return enter();
+  socket = new WebSocket(CARD || `${location.protocol.replace("http", "ws")}//${location.host}/app/ws`);
+  socket.binaryType = "arraybuffer";
+  socket.onopen = () => { if (ticket) socket.send(again ? ticket + " " + again : ticket); else tries = 0; if (viewing && viewing !== "new") { measure(); if (taken) elsewhere(); else send("open", { view: viewing }); } };
+  socket.onclose = async ({ code }) => {
+    if (OWN && code === 4403) keyed = false;
+    for (const { done, fail } of waiting.values()) CARD ? done({}) : fail(new Error("The connection was lost. Check before you try again."));
+    waiting.clear(); watching = false;
+    if (CARD) return setTimeout(enter, Math.min(150 * 2 ** tries, 15000)); // The request is over, or the connection was lost.
+    note("Reconnecting"); state = state && { ...state, away: true }; render();
+    if (++tries > 1) { // An expired sign-in sends us to Cloudflare's login page.
+      const login = await fetch("/app/", { redirect: "manual" }).then((r) => r.type === "opaqueredirect" || r.status === 403, () => false);
+      if (login) return location.reload();
+    }
+    setTimeout(() => document.hidden || join(), Math.min(400 * 2 ** tries, 8000));
+  };
+  socket.onmessage = async ({ data }) => {
+    if (typeof data !== "string") {
+      const turn = ++arrived, first = new Uint8Array(data, 0, 1)[0];
+      if (first < 3) return film(data, first === 1, turn);
+      const picture = await drawable(data);
+      send("ack");
+      if (picture) draw(picture, picture.width, picture.height, turn);
+      return;
+    }
+    let m = JSON.parse(data);
+    if (m.t === "aside") return aside(m);
+    if (m.t === "state") {
+      if (CARD) { me = m.me; state = m; return shows(m); }
+      state = { ...state, ...m, away: false }; me = state.me; m = state; // Only what changed comes.
+      if (!section) { // A computer goes on where he was, unless something waits for him.
+        section = m.requests.length ? "requests" : "browsers";
+        if (mouse && !viewing && !linked && !m.requests.length && !location.hash) return look(m.mine.some((one) => "t=" + one.id === kept.last) ? kept.last : m.mine.length ? "t=" + m.mine[0].id : "new");
+      }
+      if (linked && sessionOf(linked)) return look("s=" + linked, linked = null);
+      render();
+    }
+    else if (m.t === "did") { const { done, fail } = waiting.get(m.n) || {}; waiting.delete(m.n); if (m.error) fail?.(new Error(m.error)); else done?.(m); }
+    else if (m.t === "said") say(m.text);
+    else if (m.t === "glance") { glanceOf(m.view).next = m.picture; if (!(late ||= !!pressing)) paint(); }
+    else if (m.view && m.view !== viewing) return;
+    else if (m.t === "glimpse") { glimpse = m.picture; showLive(); }
+    else if (m.t === "view") { if (taking) taking = !send("take"); taken = false; page = fresh_(viewing); $("menu").hidden = true; stop(); measure(); }
+    else if (m.t === "page") { page = m; where(); for (const file of m.files) saved(file); measure(); follow(); strip(); offer(); }
+    else if (m.t === "gone") { stop(); m.why ? note(m.why, CARD ? "Close" : "Show browsers", close) : close(); }
+    else if (m.t === "locked") lock(m.why);
+    else if (m.t === "unseen") note(m.why, "Enter PIN", () => lock());
+    else if (m.t === "taken") { taken = true; stop(); elsewhere(); }
+    else if (m.t === "copied") took(m);
+    else if (m.t === "files") choose(m);
+    else if (m.t === "dialog") { asking = m.kind ? m : null; m.kind ? question(m) : sheet.kind === "dialog" && sheet.close(); }
+  };
+}
+// A picture that can be drawn. In an app's web view createImageBitmap can fail or never answer. Then it is read as an
+// image from here on, as the picture in a chat is, which works everywhere.
+let simply = false;
+async function drawable(data) {
+  if (!simply) {
+    let why = "no answer";
+    const picture = await Promise.race([createImageBitmap(new Blob([data])).catch((problem) => { why = String(problem); }), new Promise((done) => setTimeout(done, 1500))]);
+    if (picture) return picture;
+    if (!simply && CARD) send("trouble", { got: arrived, drew: drawn, why });
+    simply = true;
+  }
+  let text = "";
+  for (let i = 0, bytes = new Uint8Array(data); i < bytes.length; i += 32768) text += String.fromCharCode(...bytes.subarray(i, i + 32768));
+  const image = new Image();
+  return new Promise((done) => { image.onload = () => done(image); image.onerror = () => done(null); image.src = "data:image/jpeg;base64," + btoa(text); });
+}
+// The page as video, or as plain pictures where that cannot be played. An older one never covers a newer one.
+let arrived = 0, drawn = 0, owed = 0, films = null, tries_ = "VideoDecoder" in window ? 3 : 0; // How often its video may still fail before plain pictures do.
+function draw(picture, w, h, turn) {
+  if (turn > drawn && viewing && !taken) {
+    drawn = turn;
+    if (screen_.width !== w || screen_.height !== h) Object.assign(screen_, { width: w, height: h });
+    pen.drawImage(picture, 0, 0, screen_.width, screen_.height); note("");
+  }
+  picture.close?.();
+}
+function film(data, first, turn) {
+  const again = () => { films = null; owed = 0; if (--tries_ < 1) measure(); send("again"); };
+  try {
+    if (first && !(films?.state === "configured" && navigator.userAgentData)) { // Chrome goes on with the same player when the size changes.
+      if (films?.state === "configured") films.close();
+      for (; owed > 0; owed--) send("ack"); // The old player never shows what it still had.
+      films = new VideoDecoder({ output: (frame) => { owed--; send("ack"); draw(frame, frame.displayWidth, frame.displayHeight, frame.timestamp); }, error: again });
+      films.configure({ codec: "avc1.640033", optimizeForLatency: true });
+    }
+    owed++;
+    films?.decode(new EncodedVideoChunk({ type: first ? "key" : "delta", timestamp: turn, data: new Uint8Array(data, 1) }));
+  } catch { again(); }
+}
+addEventListener("visibilitychange", () => { if (!document.hidden && (CARD ? !(socket?.readyState < 2) : socket?.readyState > 1)) join(); watch(); });
+addEventListener("pagehide", () => socket?.close()); // Or Safari keeps the browser open behind the next page.
+addEventListener("pageshow", (e) => e.persisted && socket?.readyState > 1 && join());
+
+// Where we are: a section, a request (#<id>) or a browser (#s=<session>, #t=<tab>).
+function route() {
+  const to = decodeURIComponent(location.hash.slice(1));
+  if (/^[st]=.|^new$/.test(to)) return look(to);
+  if (viewing) leave();
+  if (SECTIONS[to]) section = to; else if (to) { section = "requests"; linked = to; }
+  render();
+}
+if (!CARD) addEventListener("hashchange", route);
+const mark = (to) => CARD || history.replaceState(null, "", "#" + to);
+function go(to) { if (viewing) leave(); section = to; linked = null; mark(to); shown = ""; render(); main.scrollTop = 0; }
+const fresh_ = (view) => ({ fields: [], fitted: true, mine: view?.[0] === "t", phone: small && view?.[0] === "t" });
+function look(view, tab) {
+  stop(); seek(false);
+  viewing = view; taken = false; page = fresh_(view); mark(view); sheet.close(); note("Opening"); offer();
+  $("viewer").classList.toggle("new", view === "new"); $("start").hidden = view !== "new"; where();
+  if (view === "new") { send("leave"); start_(); render(); return; }
+  if (view[0] === "t") kept.last = view;
+  render(); measure();
+  send("open", { view, tab });
+  if (mouse) type();
+  fits();
+  clearTimeout(slow);
+  if (CARD) slow = setTimeout(() => { // Or it would say Opening for ever.
+    if (viewing !== view || $("note").hidden || $("note").firstChild.textContent !== "Opening") return;
+    send("trouble", { got: arrived, drew: drawn, why: "nothing to see" });
+    note("No picture yet", "Try again", () => { hangUp(); look(view); enter(); });
+  }, 6000);
+}
+let slow;
+function leave() { send("leave"); stop(); seek(false); viewing = null; $("viewer").hidden = main.hidden = false; fits(); }
+const close = () => go(state?.live ? "live" : state?.requests.length ? "requests" : "browsers");
+
+// Lists
+let shown = "", bar = "", pressing = 0, late = false, movedAt = 0, order = "";
+// A list that changes under a finger would swallow the tap, so it waits until the finger is up. An iPhone also
+// drops the tap when anything new is drawn in the 0.4 seconds after that, so nothing is until then.
+for (const name of ["pointerdown", "pointerup", "pointercancel"]) addEventListener(name, () => {
+  clearTimeout(pressing);
+  pressing = name === "pointerdown" ? -1 : setTimeout(() => { pressing = 0; if (late) render(); }, 450);
+}, true);
+addEventListener("click", () => { clearTimeout(pressing); pressing = 0; if (late) setTimeout(render); }, true);
+const item = (button, ...more) => el("div", { className: "item" }, button, ...more);
+const words = (text, small, now) => el("span", { className: "words" }, el("span", { className: now ? "now" : "", textContent: text }), small && el("small", { textContent: small }));
+const line = (onclick, ...inside) => item(el("button", { onclick }, ...inside));
+const list = (...items) => el("div", { className: "list" }, ...items);
+const join_ = (...parts) => parts.filter(Boolean).join(" · ");
+function render() {
+  $("viewer").hidden = !viewing; main.hidden = $("nav").hidden = !!viewing;
+  watch();
+  if (late = !state || !!pressing) return;
+  const { requests, sessions, mine } = state;
+  const bar_ = JSON.stringify([section, !!viewing, requests.length]);
+  if (bar !== bar_) $("nav").replaceChildren(...Object.entries(SECTIONS).map(([name, [title, path]]) => {
+    const button = el("button", { onclick: () => go(name) }, icon(path), el("span", { textContent: title }), name === "requests" && requests.length > 0 && el("b", { textContent: requests.length }));
+    if (name === section && !viewing) button.setAttribute("aria-current", "page");
+    return button;
+  }));
+  if (bar !== bar_) { bar = bar_; slide(); }
+  $("count").textContent = sessions.length + mine.length;
+  strip(); rows();
+  if (viewing === "new" && !$("start").childElementCount) start_();
+  if (viewing) return;
+  if (section === "live") return showLive();
+  paint();
+  const now = JSON.stringify([section, linked, section === "logins" ? [state.logins, state.profiles, state.pin, state.away, state.paused] : state]);
+  if (now === shown) return;
+  if (requests.some((ask) => ask.id === document.activeElement?.form?.ask) && main.contains(document.activeElement)) return void (late = true); // He is typing in it. See focusout.
+  shown = now;
+  const ids = requests.map((ask) => ask.id).join();
+  if (ids !== order) { order = ids; movedAt = performance.now(); }
+  const banner = state.away ? el("div", { className: "banner" }, el("p", { textContent: "Reconnecting" }))
+    : state.paused && el("div", { className: "banner" }, el("p", { textContent: "All agents are stopped" }), el("button", { className: "solid", textContent: "Resume", onclick: () => does(act("resume")) }));
+  main.className = section;
+  const had = document.activeElement;
+  main.replaceChildren(...[banner, ...{ requests: showRequests, browsers: showBrowsers, logins: showLogins, history: showHistory }[section]()].filter(Boolean));
+  if (had === hunt && hunt.isConnected) hunt.focus({ preventScroll: true });
+}
+function slide() { // The light part of the bar moves to the open section.
+  const on = $("nav").querySelector("[aria-current]");
+  if (on) { $("nav").style.setProperty("--at", on.offsetLeft + "px"); $("nav").style.setProperty("--wide", on.offsetWidth + "px"); }
+  lens();
+}
+// Chrome can also bend what is behind the bar at its edges, as a thick piece of glass does. Red and green say how far to look sideways and up.
+function lens() {
+  const nav = $("nav"), w = nav.offsetWidth, h = nav.offsetHeight, r = h / 2, edge = 20;
+  if (!w || !navigator.userAgentData || lens.size === w + "x" + h) return;
+  lens.size = w + "x" + h;
+  const map = el("canvas", { width: w, height: h }), pen = map.getContext("2d"), dots = pen.createImageData(w, h);
+  for (let i = 0, y = 0.5; y < h; y++) for (let x = 0.5; x < w; x++, i += 4) {
+    const dx = x - Math.min(Math.max(x, r), w - r), dy = y - r, far = Math.hypot(dx, dy) || 1, bend = Math.max(0, 1 - Math.max(0, r - far) / edge) ** 2;
+    dots.data.set([128 - (dx / far) * bend * 127, 128 - (dy / far) * bend * 127, 128, 255], i);
+  }
+  pen.putImageData(dots, 0, 0);
+  $("glass").innerHTML = `<filter id="lens" filterUnits="userSpaceOnUse" x="0" y="0" width="${w}" height="${h}" color-interpolation-filters="sRGB"><feImage href="${map.toDataURL()}" x="0" y="0" width="${w}" height="${h}" result="map"/><feDisplacementMap in="SourceGraphic" in2="map" scale="46" xChannelSelector="R" yChannelSelector="G"/></filter>`;
+  nav.classList.add("lens");
+}
+addEventListener("resize", slide);
+main.addEventListener("focusout", () => setTimeout(() => late && render()));
+const header = (title, ...more) => el("header", {}, el("h1", { textContent: title }), ...more);
+const sessionOf = (id) => state.sessions.find((one) => one.id === id), profileOf = (id) => state.profiles.find((one) => one.id === id)?.name || sessionOf(id)?.profileName || "";
+
+// Requests
+const LABELS = { yes: "Yes", no: "No", once: "Use once", always: "Always", new: "Enter a new one", done: "Done", cant: "Can't" }, pictures = new Map();
+const settled = () => performance.now() - movedAt > 500; // The list just moved, so a tap may have been meant for another request.
+function showRequests() {
+  const asks = [...state.requests].sort((a, b) => (b.id === linked) - (a.id === linked) || a.at - b.at);
+  for (const kept of [pictures, wants]) for (const id of kept.keys()) if (!asks.some((ask) => ask.id === id)) kept.delete(id);
+  const missing = linked && !asks.some((ask) => ask.id === linked) && el("p", { className: "empty", style: "padding:0 0 20px", textContent: "That request is no longer waiting." });
+  return [header("Requests"), missing, ...asks.map(card), !asks.length && !missing && el("p", { className: "empty", textContent: "Nothing is waiting" })];
+}
+// A request for logins and API keys is the form itself. Each is kept while it waits, so what he typed stays when the list is drawn again
+// or the connection is lost.
+const wants = new Map(), hostOf = (address) => address.replace(/^https:\/\//, "");
+function want(ask) {
+  if (wants.has(ask.id)) return wants.get(ask.id);
+  const { items } = ask.form, sure = !CARD || state.pin === "right", alone = items.length === 1;
+  const problem = el("p", { className: "red", role: "alert", hidden: true }), save = el("button", { className: "solid", textContent: "Save" });
+  const sets = items.map((one) => {
+    const key = one.kind === "key", name = key ? one.name : site(one.site), title = key ? "API key" : !one.password ? "Sign-in codes" : one.replace ? "New password" : "Login";
+    const all = list(...[
+      key ? one.page && item(el("button", { type: "button", onclick: () => (CARD ? asks("ui/open-link", { url: one.page }).catch(() => {}) : openTab(one.page)) }, words("Get the key", hostOf(one.page)), icon("M9 6l6 6-6 6")))
+        : one.login ? item(el("label", { textContent: "User name" }), el("span", { className: "kept", textContent: one.name })) : userField({ required: alone, value: one.name }),
+      key ? keyField({ required: alone }) : one.password && passwordField({ required: alone && (!one.login || !one.code) }),
+      !key && one.code && codeField(one.password ? "Optional" : "", alone && !one.password),
+      sure && !one.guarded && selectField("Agents", "allow", [["ask", "Ask me each time"], ["always", "May always use it"]], one.allow),
+    ].filter(Boolean));
+    return el("div", { className: "want" }, !alone && el("h3", { textContent: `${title} · ${name}` }), all,
+      key ? el("small", { textContent: "Only sent to " + one.sites.join(", ") }) : one.code && el("small", { textContent: "The code key is the setup key that the site shows with its QR code." }));
+  });
+  const send = (choice, data) => { save.disabled = true; problem.hidden = true; act("answer", { id: ask.id, choice, data }).catch((error) => { problem.textContent = error.message; problem.hidden = false; }).finally(() => { save.disabled = false; fits(); }); };
+  const made = el("form", { onsubmit: (e) => {
+    e.preventDefault();
+    send("save", { items: sets.map((set) => Object.fromEntries([...set.querySelectorAll("input,select")].map((box) => [box.name, box.value]))) });
+  } }, ...sets, problem, el("div", { className: "row" }, el("button", { type: "button", className: "gray", textContent: "No", onclick: () => settled() && send("no") }), save));
+  made.ask = ask.id;
+  wants.set(ask.id, made);
+  return made;
+}
+function card(ask) {
+  if (ask.form?.items) return el("article", { className: "card" + (ask.id === linked ? " linked" : ""), id: "r-" + ask.id }, el("div", { className: "in" },
+    el("div", { className: "site" }, el("span", { textContent: client(ask.client) }), el("small", { textContent: time(ask.at) })),
+    el("h2", { textContent: ask.title }), el("p", { textContent: ask.detail }),
+    CARD && ask.form.pin && state.pin !== "right" ? unlock() : want(ask), CARD && state.pin !== "right" && !(ask.form.pin && state.pin !== "set") && toCore()));
+  if (ask.hasPicture && !pictures.has(ask.id)) pictures.set(ask.id, el("img", { src: "picture/" + encodeURIComponent(ask.id), alt: "The page now", onerror: (e) => e.target.remove() }));
+  const session = sessionOf(ask.session), help = ask.kind === "help", view = session && el("button", { className: help ? "solid" : "gray", textContent: "Open page", onclick: () => settled() && look("s=" + ask.session) });
+  const [first, ...rest] = ask.choices.map((choice) => el("button", { className: choice === ask.choices[0] && !help ? "solid" : "gray", textContent: choice === "new" && !ask.form?.logins?.length ? "Enter login" : LABELS[choice], onclick: () => settled() && reply(ask, choice) }));
+  return el("article", { className: "card" + (ask.id === linked ? " linked" : ""), id: "r-" + ask.id }, pictures.get(ask.id), el("div", { className: "in" },
+    el("div", { className: "site" }, el("span", { textContent: ask.site ? site(ask.site) : client(ask.client) }), el("small", { textContent: time(ask.at) })),
+    el("h2", { textContent: ask.title }), ask.detail && el("p", { textContent: ask.detail }),
+    el("small", { textContent: join_(client(ask.client), session?.purpose, profileOf(ask.profile)) }),
+    CARD && state.pin === "set" ? el("div", { className: "choices" }, unlock(), toCore()) : CARD && state.pin !== "right" ? unlock() : el("div", { className: "choices" }, ...(help ? [view, el("div", { className: "row" }, ...rest, first)] : [el("div", { className: "row" }, rest.pop(), first), rest.length > 0 && el("div", { className: "row" }, ...rest.reverse()), view]))));
+}
+let pinBox = null; // Kept while he types, also when the card is drawn again.
+function unlock() { // A card can be opened by an agent too, so it takes something that only Owner knows.
+  if (state.pin !== "set") return el("div", { className: "choices" }, el("p", { textContent: state.pin === "none" ? "Set a PIN under Logins in Core Browser to use this here." : "Too many wrong PINs. Set a new one under Logins in Core Browser." }), toCore());
+  return pinBox ||= el("input", { id: "pin", className: "hidden-text", ariaLabel: "PIN", placeholder: "PIN", inputMode: "numeric", maxLength: 6, autocomplete: "off", oninput: ({ target }) => {
+    if (target.value.length < 6) return;
+    target.disabled = true;
+    act("unlock", { pin: target.value }).then((did) => { again = did.again || ""; }).catch((problem) => say(problem.message)).finally(() => { target.value = ""; target.disabled = false; target.focus(); });
+  } });
+}
+function reply(ask, choice) {
+  const { username, password, logins = [] } = ask.form || {}, send = (data) => act("answer", { id: ask.id, choice, data }).then(() => viewing && close());
+  if (choice === "new") return form(site(ask.site), "Use", ({ save, ...data }) => send({ ...data, save: !!save }), username && userField(), password && passwordField(), !sessionOf(ask.session)?.blank && checkField("Save login", "save"));
+  if (logins.length > 1 && (choice === "once" || choice === "always")) return form(site(ask.site), LABELS[choice], send, selectField("Login", "login", logins.map((one) => [one.id, one.name + (one.kind === "passkey" ? " (passkey)" : "")])));
+  does(act("answer", { id: ask.id, choice }), () => viewing && close());
+}
+
+// Browsers
+const cross = (label, onclick) => el("button", { ariaLabel: label, onclick }, icon(CROSS));
+// Pictures of the open browsers. Each is kept while its browser is open, so a new list does not blink.
+const glances = new Map();
+function watch() { const on = (section === "browsers" || section === "live" && near) && !viewing && !document.hidden; if (on !== watching && send("watch", { on })) watching = on; }
+function glanceOf(view) {
+  if (!glances.has(view)) glances.set(view, { box: el("span", { className: "glance" }), sharp: el("img", { alt: "", hidden: true }), glow: el("img", { alt: "", className: "glow", hidden: true }) });
+  return glances.get(view);
+}
+function paint() {
+  for (const one of glances.values()) if (one.next) { for (const img of [one.sharp, one.glow]) Object.assign(img, { src: one.next, hidden: false }); one.next = ""; }
+}
+function browser(view, one, title, about, tag, label, end) {
+  const { box, sharp, glow } = glanceOf(view);
+  box.replaceChildren(...[el("span", {}, markOf(one.url), site(one.url)), glow, sharp, (one.controlled || tag) && el("span", { className: "tag " + (one.controlled ? "held" : "over"), textContent: one.controlled ? "You have control" : tag })].filter(Boolean));
+  return el("article", { className: "window" }, el("button", { onclick: () => look(view) }, box, words(title, about)), el("button", { ariaLabel: label, onclick: end }, el("span", { className: "over" }, icon(CROSS))));
+}
+let unfolded = kept.agents === "1", editing = false;
+const unfold = () => { unfolded = !unfolded; kept.agents = unfolded ? "1" : ""; shown = ""; render(); };
+const stopAll = () => el("button", { className: "gray red", textContent: "Stop all", ariaLabel: "Stop all agents", onclick: () => does(act("stop_all")) });
+function showBrowsers() {
+  const { sessions, mine, profiles, favorites, paused } = state, open = new Set([...sessions.map((one) => "s=" + one.id), ...mine.map((one) => "t=" + one.id)]);
+  for (const view of glances.keys()) if (!open.has(view)) glances.delete(view);
+  return [
+    header("Browsers", el("button", { className: "glass brief", onclick: () => look("new") }, icon(PLUS), "New tab")),
+    sessions.length > 0 && el("button", { className: "fold", ariaExpanded: String(unfolded), onclick: unfold }, words("Agents", [...new Set(sessions.map((one) => client(one.client)))].join(", "), true), el("span", { textContent: sessions.length }), icon(CHEVRON)),
+    sessions.length > 0 && unfolded && el("div", { className: "windows" }, ...sessions.map((one) => browser("s=" + one.id, one, one.purpose || one.title || client(one.client), join_(one.url && site(one.url), one.blank ? "Private" : one.profileName), client(one.client), "Stop " + (one.purpose || client(one.client)), () => does(act("stop", { session: one.id }))))),
+    sessions.length > 0 && unfolded && !paused && el("div", { style: "display:grid;justify-content:end;margin-top:14px" }, stopAll()),
+    mine.length > 0 && el("h3", { textContent: "Your tabs" }),
+    mine.length > 0 && el("div", { className: "windows" }, ...mine.map((one) => browser("t=" + one.id, one, one.title || site(one.url), join_(one.title && site(one.url), profileOf(one.profile) || "Private"), "", "Close " + site(one.url), () => shut(one)))),
+    ...places(),
+    el("h3", { textContent: "Profiles" }),
+    el("div", { className: "tiles" }, ...profiles.map((one) => el("button", { className: "tile", onclick: () => showProfile(one) }, face(one.id), words(one.name))), el("button", { className: "tile", onclick: () => form("New profile", "Add", (data) => act("add_profile", data), field("Name", { name: "name", required: true, maxLength: 60 })) }, icon(PLUS), "New profile")),
+  ];
+}
+// Favorites, as icons. A tap opens one in a new tab.
+function places(profile) {
+  const { favorites } = state, change = () => { editing = !editing; shown = ""; viewing === "new" ? start_(true) : render(); };
+  if (!favorites.length) return [];
+  return [el("div", { className: "small" }, el("h3", { textContent: "Favorites" }), el("button", { textContent: editing ? "Done" : "Edit", onclick: change })),
+    el("div", { className: "places" }, ...favorites.map((one) => el("button", { ariaLabel: (editing ? "Remove " : "") + one.title, onclick: () => (editing ? does(act("unmark", { url: one.url }), () => viewing === "new" && start_(true)) : openTab(one.url, profile)) },
+      el("span", { className: "plate" }, markOf(one.url)), el("span", { textContent: one.title }), editing && el("span", { className: "cross" }, icon(CROSS)))))];
+}
+let opening = false;
+function openTab(url, profile = kept.profile) {
+  if (opening) return;
+  opening = true;
+  if (!state.profiles.some((one) => one.id === profile) && profile !== "private") profile = usual();
+  act("new", { url, profile, phone: small }).then((m) => look(m.view), (problem) => say(problem.message)).finally(() => { opening = false; });
+}
+const usual = () => state.profiles.find((one) => one.usual)?.id;
+let whose = "";
+function start_(again) { // A new tab.
+  if (!state) return;
+  if (!again) { whose ||= kept.profile; editing = false; }
+  if (whose !== "private" && !state.profiles.some((one) => one.id === whose)) whose = usual();
+  const box = el("input", { id: "search", ariaLabel: "Search", placeholder: "Search or enter an address", inputMode: "url", enterKeyHint: "go", autocomplete: "off", autocapitalize: "off", spellcheck: false, value: again && $("search")?.value || "" });
+  const pick = (id, name) => { const button = el("button", { onclick: () => { whose = id; if (id !== "private") kept.profile = id; start_(true); } }, face(id), name); button.setAttribute("aria-pressed", String(id === whose)); return button; };
+  $("start").replaceChildren(el("form", { onsubmit: (e) => { e.preventDefault(); if (box.value.trim()) openTab(box.value, whose); } }, box), el("div", {}, ...places(whose)),
+    el("div", { className: "whose", role: "group", ariaLabel: "Profile" }, ...state.profiles.map((one) => pick(one.id, one.name)), pick("private", "Private")));
+  where();
+  if (mouse) box.focus();
+}
+function newTab(profile) { whose = profile || whose; if (profile && profile !== "private") kept.profile = profile; look("new"); }
+// Closing one of his tabs goes to the one beside it.
+function shut(one, tab) {
+  const here = viewing === "t=" + one.id && !(one.tabs.length > 1), at = state.mine.indexOf(one), next = state.mine[at + 1] || state.mine[at - 1];
+  does(act("close", { tab: one.id, target: one.tabs.length > 1 ? tab?.id : undefined }), () => { whose = ""; if (here) mouse ? look(next ? "t=" + next.id : "new") : close(); });
+}
+function showProfile(one) {
+  const looks = el("div", { className: "icons", role: "group", ariaLabel: "Icon" }, ...Object.entries(ICONS).map(([name, path]) => { const button = el("button", { ariaLabel: name, onclick: () => does(act("profile_icon", { profile: one.id, icon: name }), () => sheet.close()) }, icon(path)); button.setAttribute("aria-pressed", String(one.icon === name)); return button; }));
+  open("profile", el("div", {}, el("h2", { textContent: one.name }), looks, list(line(() => newTab(one.id), icon(PLUS), "New tab"),
+    line(() => form("Rename " + one.name, "Save", (data) => act("rename_profile", { profile: one.id, ...data }), field("Name", { name: "name", value: one.name, required: true, maxLength: 60 })), icon(PENCIL), "Rename"),
+    !one.first && line(() => sure(`Delete ${one.name}? Its sign-ins and saved logins are deleted too.`, () => act("delete_profile", { profile: one.id })), el("span", { className: "red", textContent: "Delete" })))));
+}
+// The row at the top of a computer: his own tabs, and a list of the agents that opens over the page.
+let drawn_ = "", dropped = false;
+function drop(on) { dropped = on; rows(); }
+addEventListener("pointerdown", (e) => dropped && !e.target.closest("#agents,#fold") && drop(false), true);
+addEventListener("keydown", (e) => { if (dropped && e.key === "Escape") { e.preventDefault(); e.stopPropagation(); drop(false); } }, true);
+function rows() {
+  if (!mouse) return;
+  const { sessions, mine, requests, favorites, profiles } = state, now = JSON.stringify([sessions, mine, requests.length, favorites, profiles, viewing, dropped]);
+  if (now === drawn_) return;
+  drawn_ = now;
+  $("home").replaceChildren($("home").firstChild, ...(requests.length ? [el("b", { textContent: requests.length })] : []));
+  $("home").classList.toggle("now", !viewing);
+  $("fold").hidden = !sessions.length; dropped &&= sessions.length > 0; $("fold").setAttribute("aria-expanded", dropped);
+  $("fold").replaceChildren("Agents", el("b", { textContent: sessions.length }), icon(CHEVRON));
+  $("agents").hidden = !dropped;
+  $("agents").replaceChildren(...sessions.map((one) => el("button", { className: viewing === "s=" + one.id ? "now" : "", onclick: () => { drop(false); look("s=" + one.id); } }, markOf(one.url), words(one.purpose || site(one.url), join_(client(one.client), one.url && site(one.url), one.blank ? "Private" : one.profileName)), requests.some((ask) => ask.session === one.id) && el("b", { textContent: "Waiting" }))));
+  const tab = (now, title, mark, press, end, about) => el("div", { className: "tab" + (now ? " now" : ""), title: about }, el("button", { onclick: press, onauxclick: (e) => e.button === 1 && end() }, mark, el("span", { textContent: title })), el("button", { ariaLabel: "Close " + title, onclick: end }, icon(CROSS)));
+  $("mine").replaceChildren(...mine.flatMap((one) => (one.tabs.length ? one.tabs : [{ url: one.url, title: one.title, on: true }]).map((each) =>
+    tab(viewing === "t=" + one.id && each.on, each.title || site(each.url), profileOf(one.profile) ? markOf(each.url) : face(""), () => look("t=" + one.id, each.id), () => shut(one, each), join_(site(each.url), profileOf(one.profile) || "Private")))),
+    ...(viewing === "new" ? [tab(true, "New tab", icon(PLUS), () => $("search").focus(), () => (mine.length ? look("t=" + mine.at(-1).id) : go("browsers")), "")] : []));
+  $("mine").querySelector(".now")?.scrollIntoView({ block: "nearest", inline: "nearest" });
+  $("marks").replaceChildren(...favorites.map((one) => el("button", { title: one.title, onclick: (e) => (viewing?.[0] === "t" && !e.metaKey && !e.ctrlKey ? goTo(one.url) : openTab(one.url, viewing === "new" ? whose : undefined)), onauxclick: (e) => e.button === 1 && openTab(one.url),
+    oncontextmenu: (e) => { e.preventDefault(); open("favorite", el("div", {}, el("h2", { textContent: one.title }), list(line(() => { sheet.close(); openTab(one.url); }, icon(PLUS), "Open in a new tab"), line(() => { sheet.close(); does(act("unmark", { url: one.url })); }, el("span", { className: "red", textContent: "Remove" }))))); } }, markOf(one.url), el("span", { textContent: one.title }))));
+}
+$("home").onclick = () => go(state?.requests.length ? "requests" : "browsers");
+$("plus").onclick = () => newTab();
+$("fold").onclick = () => drop(!dropped);
+
+// Logins
+const hunt = el("input", { id: "hunt", type: "search", ariaLabel: "Search logins", placeholder: "Search logins", autocomplete: "off", autocapitalize: "off", spellcheck: false, oninput: () => sift() });
+function sift() { const text = hunt.value.trim().toLowerCase(); for (const row of main.querySelectorAll("[data-find]")) row.hidden = !row.dataset.find.includes(text); }
+function showLogins() {
+  const logins = state.logins.filter((one) => one.kind !== "key").sort((a, b) => site(a.site).localeCompare(site(b.site))), keys = state.logins.filter((one) => one.kind === "key");
+  const row = (one, title, ...about) => line(() => showLogin(one), words(title, join_(...about)), one.protected && icon(LOCK), el("small", { textContent: one.allow === "always" ? "Always" : "Ask me" }));
+  const sites = logins.map((one) => { const line = row(one, site(one.site), one.name, one.kind === "passkey" && "Passkey", one.hasCode && "Sign-in code", profileOf(one.profile), one.protected && "Protected"); line.dataset.find = line.textContent.toLowerCase(); return line; });
+  if (logins.length > 8) queueMicrotask(sift); else hunt.value = "";
+  return [
+    header("Logins"),
+    list(line(() => form("Add a login", "Save", (data) => act("save_login", data), field("Site", { name: "site", inputMode: "url", placeholder: "example.com", required: true, autocomplete: "off" }), userField(), passwordField(), codeField("Optional"), profileField()), icon(PLUS), "Add a login"), line(importLogins, icon("M12 4v11M7.5 11l4.5 4.5 4.5-4.5M5 19.5h14"), words("Import logins", "NordPass, Chrome and others")), line(addKey, icon(PLUS), "Add an API key"),
+      line(() => form("PIN for chats", "Save", (data) => act("pin", data), pinField()), icon(LOCK), words("PIN for chats", state.pin === "stopped" ? "Too many wrong tries. Set a new one." : "To answer in a chat"), el("small", { textContent: state.pin === "none" ? "Not set" : "Set" }))),
+    logins.length > 0 && el("h3", { textContent: "Sites" }),
+    logins.length > 8 && hunt,
+    logins.length > 0 && list(...sites),
+    keys.length > 0 && el("h3", { textContent: "API keys" }),
+    keys.length > 0 && list(...keys.map((one) => row(one, one.name, one.sites?.join(", "), one.protected && "Protected"))),
+  ];
+}
+// A CSV file, where a quoted value can hold commas, quotes and new lines.
+function table(text) {
+  const first = text.slice(0, text.search(/[\r\n]|$/)), split = [",", ";", "\t"].sort((a, b) => first.split(b).length - first.split(a).length)[0], rows = [[]];
+  let cell = "", quoted = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (quoted) { if (c !== '"') cell += c; else if (text[i + 1] === '"') cell += text[++i]; else quoted = false; }
+    else if (c === '"' && !cell) quoted = true;
+    else if (c === split) { rows.at(-1).push(cell); cell = ""; }
+    else if (c === "\n") { rows.at(-1).push(cell); cell = ""; rows.push([]); }
+    else if (c !== "\r") cell += c;
+  }
+  rows.at(-1).push(cell);
+  return rows.filter((row) => row.some(Boolean));
+}
+const COLUMNS = { url: ["url", "loginuri", "website", "websiteurl", "uri", "urls"], more: ["additionalurls"], username: ["username", "loginusername", "login", "user", "email"], password: ["password", "loginpassword"], code_secret: ["totp", "logintotp", "otpauth", "otpsecret", "otpurl", "otp"] };
+function exported(text) { // What any password manager's file holds: its columns are found by name.
+  const [head = [], ...rows] = table(text.replace(/^\ufeff/, "")), names = head.map((name) => name.toLowerCase().replace(/[^a-z0-9]/g, ""));
+  const has = (part) => COLUMNS[part].some((name) => names.includes(name)), of = (row, part) => COLUMNS[part].map((name) => row[names.indexOf(name)]).find(Boolean) || "";
+  if (!has("url") || !has("password")) throw new Error("This file has no website and password columns.");
+  const host = (address) => { try { const at = new URL(address.includes("://") ? address : "https://" + address); return /^https?:$/.test(at.protocol) && at.hostname.includes(".") ? at.hostname : ""; } catch { return ""; } };
+  const found = new Map();
+  let left = 0;
+  for (const row of rows) {
+    const url = of(row, "url").trim(), all = url + " " + of(row, "more"), hosts = new Set((all.match(/https?:\/\/[^\s,"'\]]+/g) || [url]).map(host).filter(Boolean)), password = of(row, "password");
+    if (!hosts.size || !password) { left++; continue; }
+    for (const at of [...hosts].slice(0, 20)) { const one = { site: at, username: of(row, "username").trim(), password, code_secret: of(row, "code_secret").trim() }; found.set(JSON.stringify(one), one); }
+  }
+  return { logins: [...found.values()], left };
+}
+const many = (count, one, more = one + "s") => count.toLocaleString() + " " + (count === 1 ? one : more);
+function importLogins() {
+  const input = el("input", { type: "file", id: "device", accept: ".csv,text/csv" }), problem = el("p", { className: "red", role: "alert", hidden: true });
+  input.onchange = async () => {
+    problem.hidden = true;
+    try {
+      const { logins, left } = exported(await input.files[0].text());
+      if (!logins.length) throw new Error("There are no logins in this file.");
+      const send = async (data, replace) => {
+        const sum = { added: 0, same: 0, other: 0, bad: 0 };
+        for (let from = 0; from < logins.length; from += 200) { const m = await act("import", { profile: data.profile, replace, logins: logins.slice(from, from + 200) }); for (const name in sum) sum[name] += m[name]; }
+        brought(sum, left, () => send(data, true));
+      };
+      form("Import " + many(logins.length, "login"), "Import", (data) => send(data, false), profileField());
+    } catch (error) { problem.textContent = error.message; problem.hidden = false; input.value = ""; }
+  };
+  open("import", el("div", {}, el("h2", { textContent: "Import logins" }), el("p", { textContent: "In NordPass, open Settings, then Export Items, and save the CSV file. Then choose it here." }), problem, input, el("label", { className: "button solid", htmlFor: "device", textContent: "Choose the CSV file" })));
+}
+function brought({ added, same, other, bad }, left, again) {
+  open("import", el("div", {}, el("h2", { textContent: many(added, "login") + " imported" }),
+    same > 0 && el("p", { textContent: many(same, "login was", "logins were") + " already here." }),
+    left + bad > 0 && el("p", { textContent: many(left + bad, "item") + " without a website or a password left out." }),
+    other > 0 && el("p", { textContent: many(other, "login is", "logins are") + " here with another password." }),
+    el("p", { textContent: "Delete the CSV file now. Anyone who opens it can read your passwords." }),
+    other > 0 && el("button", { className: "gray", textContent: "Use the file's passwords", onclick: (e) => { e.target.disabled = true; does(again()); } }),
+    el("button", { className: "solid", textContent: "Done", onclick: () => sheet.close() })));
+}
+function addKey() {
+  const other = field("Header", { name: "other", placeholder: "X-Header-Name", autocomplete: "off", autocapitalize: "off" }), how = selectField("Sent as", "how", [["bearer", "Authorization: Bearer"], ["X-API-Key", "X-API-Key"], ["other", "Another header"]]);
+  other.hidden = true; how.querySelector("select").onchange = (e) => { other.hidden = e.target.value !== "other"; };
+  form("Add an API key", "Save", ({ how, other, ...data }) => act("save_key", { ...data, header: how === "bearer" ? "Authorization" : how === "other" ? other : how, prefix: how === "bearer" ? "Bearer " : "" }),
+    field("Name", { name: "name", required: true, autocomplete: "off" }), keyField({ required: true }), field("Sites", { name: "sites", placeholder: "api.example.com", required: true, inputMode: "url", autocomplete: "off", autocapitalize: "off" }), how, other);
+}
+function showLogin(one) {
+  const key = one.kind === "key", title = key ? one.name : site(one.site), pick = el("div", { className: "pick", role: "group", ariaLabel: "When an agent wants to use it" }, ...[["ask", "Ask me"], ["always", "Always"]].map(([how, text]) => {
+    const button = el("button", { type: "button", textContent: text, disabled: one.protected && how === "always", onclick: () => does(act("allow", { id: one.id, how }), () => sheet.close()) });
+    button.setAttribute("aria-pressed", String(one.allow === how));
+    return button;
+  }));
+  const change = (label, ...fields) => line(() => form(title, "Save", (data) => act("change_login", { id: one.id, ...data }), ...fields), icon("M5 19l1-4L16 5l3 3L9 18zM14 7l3 3"), label);
+  open("login", el("div", {}, el("h2", { textContent: title }), el("p", {}, el("small", { textContent: key ? one.sites?.join(", ") : join_(one.name, profileOf(one.profile), one.protected && "Protected") })), pick,
+    list(...(key ? [change("New key", keyField({ required: true })), change("Name and sites", field("Name", { name: "name", value: one.name, required: true }), field("Sites", { name: "sites", value: one.sites?.join(" ") || "", required: true, autocapitalize: "off" }))]
+      : one.kind === "login" ? [change("New user name or password", userField({ required: false, placeholder: one.name || "" }), passwordField({ required: false, placeholder: one.hasPassword ? "Saved" : "" })), change(one.hasCode ? "New sign-in code key" : "Add sign-in codes", codeField("", true))] : []),
+      line(() => sure(`Delete ${key ? "the key " + one.name : one.kind === "passkey" ? "the passkey for " + title : join_("the login for " + title, one.name)}?`, () => act("forget", { id: one.id })), el("span", { className: "red", textContent: "Delete" })))));
+}
+
+// History
+let past = [], pastEnd = false, reading = false;
+async function read(before) {
+  if (reading) return;
+  reading = true;
+  await act("history", { before }).then(({ entries }) => { past = before ? [...past, ...entries] : entries; pastEnd = entries.length < 100; }, () => {});
+  reading = false; shown = "again"; if (section === "history" && !viewing) { fresh = true; render(); }
+}
+let fresh = false;
+function showHistory() {
+  if (!fresh && past.length <= 100) read(); // The first page again whenever something happens.
+  fresh = false;
+  const days = Map.groupBy ? Map.groupBy(past, (one) => day(one.at)) : past.reduce((all, one) => all.set(day(one.at), [...(all.get(day(one.at)) || []), one]), new Map());
+  return [header("History"), !past.length && el("p", { className: "empty", textContent: "Nothing yet" }), ...[...days].flatMap(([name, entries]) => [el("h3", { textContent: name }), list(...entries.map((one) => item(el("div", { className: "words", style: "padding:9px 16px" }, el("span", { textContent: one.what[0].toUpperCase() + one.what.slice(1), style: "white-space:normal" }), el("small", { textContent: join_(time(one.at), client(one.who), one.site && site(one.site.includes(":") ? one.site : "https://" + one.site), profileOf(one.profile)) })))))]),
+    past.length > 0 && !pastEnd && el("button", { className: "gray", style: "margin:18px auto", textContent: "Earlier", onclick: () => read(past.at(-1).id) })];
+}
+
+// Sheets
+function open(kind, ...inside) { sheet.kind = kind; sheet.classList.toggle("corner", mouse && /^(more|who|files_)$/.test(kind)); sheet.replaceChildren(...inside); sheet.scrollTop = 0; if (!sheet.open) { stop(); sheet.showModal(); fits(); } const input = sheet.querySelector("input:not([type=file])"); if (input && (kind !== "form" || mouse || !input.value)) { input.focus(); input.select(); } }
+sheet.addEventListener("close", () => { if (sheet.kind === "pin" && !unlocked) { taking = false; if (asking) setTimeout(question, 0, asking); } fits(); sheet.kind = ""; sheet.replaceChildren(); refit(); }); // What was typed goes with it.
+sheet.addEventListener("click", (e) => e.target === sheet && sheet.kind !== "dialog" && sheet.close());
+let pull = null; // Drag a sheet down to close it.
+sheet.addEventListener("touchstart", (e) => { pull = sheet.kind !== "dialog" && sheet.scrollTop <= 0 ? e.touches[0].clientY : null; }, { passive: true });
+sheet.addEventListener("touchmove", (e) => { if (pull !== null) sheet.style.transform = `translateY(${Math.max(0, e.touches[0].clientY - pull)}px)`; }, { passive: true });
+sheet.addEventListener("touchend", (e) => { if (pull !== null && e.changedTouches[0].clientY - pull > 90) sheet.close(); sheet.style.transform = ""; pull = null; });
+sheet.addEventListener("cancel", (e) => sheet.kind === "dialog" && e.preventDefault());
+function field(label, more) {
+  const input = el("input", { ariaLabel: label, spellcheck: false, ...more });
+  // A computer's browser fills in empty sign-in boxes by itself. It leaves a locked one alone, so only what Owner types or picks is sent.
+  if (mouse && /user|password/.test(input.name)) { input.readOnly = true; input.addEventListener("focus", () => { input.readOnly = false; }); }
+  return item(el("label", { textContent: label, onclick: () => input.focus() }), input);
+}
+const userField = (more) => field("User name", { name: "username", autocomplete: "username", autocapitalize: "off", inputMode: "email", required: true, ...more });
+const passwordField = (more) => field("Password", { name: "password", type: "password", autocomplete: "current-password", required: true, ...more });
+// Not password boxes: the phone would offer its passwords for them.
+const codeField = (placeholder, required = false) => field("Code key", { name: "code_secret", className: "hidden-text", placeholder, required, autocomplete: "off", autocapitalize: "off" });
+const keyField = (more) => field("Key", { name: "value", className: "hidden-text", autocomplete: "off", autocapitalize: "off", ...more });
+const pinField = (more) => field("PIN", { name: "pin", className: "hidden-text", inputMode: "numeric", pattern: "[0-9]{6}", maxLength: 6, title: "Six digits", placeholder: "Six digits", required: true, autocomplete: "off", ...more });
+function selectField(label, name, options, value) {
+  const box = el("select", { name, ariaLabel: label }, ...options.map(([value, text]) => el("option", { value, textContent: text })));
+  if (options.some(([one]) => one === value)) box.value = value;
+  return item(el("label", { textContent: label }), box);
+}
+const checkField = (label, name) => item(el("label", { className: "check" }, el("span", { textContent: label }), el("input", { type: "checkbox", name, checked: true })));
+const profileField = (value) => selectField("Profile", "profile", state.profiles.map((one) => [one.id, one.name]), value || state.profiles.find((one) => one.usual)?.id);
+function form(title, label, save, ...fields) {
+  const button = el("button", { className: "solid", textContent: label }), problem = el("p", { className: "red", role: "alert", hidden: true });
+  open("form", el("form", { noValidate: false, onsubmit: (e) => {
+    e.preventDefault(); button.disabled = true; problem.hidden = true;
+    save(Object.fromEntries(new FormData(e.target))).then(() => sheet.kind === "form" && sheet.close(), (error) => { button.disabled = false; problem.hidden = false; problem.textContent = error.message; });
+  } }, el("h2", { textContent: title }), list(...fields.filter(Boolean)), problem, button));
+}
+function sure(text, yes, label = "Delete") { open("sure", el("div", {}, el("p", { textContent: text }), el("div", { className: "row" }, el("button", { className: "gray", textContent: "Cancel", onclick: () => sheet.close() }), el("button", { className: "solid" + (label === "Delete" ? " red" : ""), textContent: label, onclick: () => { sheet.close(); does(yes()); } })))); }
+
+// The browser being watched, scaled to fit.
+let page = { fields: [], fitted: true }, wide = false, zoom = +kept.zoom || (mouse ? 0.9 : 1), finding = false, own = { w: 390, h: 700 }, size = own, view = { s: 1, x: 0, y: 0 }, keys = $("words"), box_ = null, typed = "", copied = "", taken = false;
+const area = () => ({ w: stage.clientWidth, h: stage.clientHeight });
+// A page that keeps its own size, an agent's or a phone's on a computer, is never drawn larger than it is.
+const whole = () => page.fitted && !(mouse && page.phone);
+const least = () => (whole() ? area().w / size.w : Math.min(mouse ? 1 : 9, area().w / size.w, area().h / size.h));
+const desk = () => !mouse && (page.mine && small ? !page.phone : wide); // A computer's site on a phone.
+function place(next = view) {
+  const { w, h } = area(), s = Math.min(Math.max(next.s, least()), least() * 6), keep = (at, room, all) => (all < room ? (room - all) / 2 : Math.min(0, Math.max(at, room - all)));
+  view = { s, x: keep(next.x, w, size.w * s), y: keep(next.y, h, size.h * s) };
+  Object.assign(screen_.style, { width: size.w + "px", height: size.h + "px", transform: `translate(${view.x}px,${view.y}px) scale(${s})` });
+  float(); offer();
+}
+function measure() {
+  const vv = visualViewport;
+  if (!mouse) Object.assign($("app").style, CARD && !viewing ? { height: "", top: "" } : { height: vv.height + "px", top: vv.offsetTop + "px" });
+  const { w, h } = area();
+  if (!viewing || viewing === "new" || !w || !h) return;
+  if (!typing() && !sheet.open && !finding) {
+    const width = mouse && page.phone ? Math.min(412, Math.round(w)) : Math.round((desk() ? WIDE : w) / zoom);
+    own = { w: width, h: mouse && page.phone ? Math.min(915, Math.round(h)) : Math.round((h * width) / w) };
+    const now = JSON.stringify({ ...own, touch: !mouse, phone: small, sharp: desk() ? 1.5 : Math.max(1, Math.min(2, devicePixelRatio * (mouse && page.phone ? 1 : zoom))), films: tries_ > 0 });
+    if (now !== measured.now || socket !== measured.socket) { if (send("size", JSON.parse(now))) measured = { now, socket }; }
+  }
+  const next = page.fitted && !page.light ? own : { w: page.size[0], h: page.size[1] };
+  if (next.w !== size.w || next.h !== size.h) { size = next; view = { s: 0, x: 0, y: 0 }; }
+  place();
+}
+let fitting, measured = {};
+const refit = () => { clearTimeout(fitting); fitting = setTimeout(measure, 120); };
+addEventListener("resize", refit);
+visualViewport.addEventListener("resize", () => (typing() ? (measure(), reveal()) : refit()));
+for (const change of ["resize", "scroll"]) visualViewport.addEventListener(change, () => document.documentElement.style.setProperty("--keyboard", Math.max(0, document.documentElement.clientHeight - visualViewport.height - visualViewport.offsetTop) + "px"));
+visualViewport.addEventListener("scroll", () => { if (!mouse) $("app").style.top = visualViewport.offsetTop + "px"; });
+const at = (e) => { const r = stage.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; };
+const inPage = (p) => ({ x: Math.round((p.x - view.x) / view.s), y: Math.round((p.y - view.y) / view.s) });
+function note(text, button, press) { $("note").hidden = !text; $("note").firstChild.textContent = text || ""; Object.assign($("retry"), { hidden: !button, textContent: button || "", onclick: press }); }
+const elsewhere = () => note("Open on another device", "Show here", () => look(viewing));
+// An agent is using this page at its own size. The first touch only takes control, because the page then changes to this screen.
+const mayTouch = () => page.fitted || (send("take"), false);
+
+// The lines above the page: what is asked, and whose hands are on it.
+function strip() {
+  if (!viewing || viewing === "new" || !state) { $("ask").hidden = $("hand").hidden = true; return; }
+  const id = viewing.slice(2), session = viewing[0] === "s" && sessionOf(id), ask = session && !page.light && state.requests.find((one) => one.session === id), tall = $("ask").hidden + $("ask").firstChild.textContent;
+  $("ask").hidden = !ask; $("ask").firstChild.textContent = ask?.title || "";
+  $("cant").hidden = $("done").hidden = ask?.kind !== "help"; $("answer").hidden = !ask || ask.kind === "help";
+  for (const [button, choice] of [["done", "done"], ["cant", "cant"]]) $(button).onclick = () => reply(ask, choice);
+  $("answer").onclick = () => open("ask", card(ask));
+  $("hand").hidden = !session; // His own tabs are always his.
+  $("hand").className = page.held ? "held" : "";
+  $("hand").firstChild.textContent = page.held ? "You have control" : session ? join_(client(session.client), session.blank ? "Private" : session.profileName) : "";
+  $("give").hidden = !page.held && !CARD; $("give").textContent = page.held ? "Give back" : "Close"; $("take").hidden = page.held;
+  if (tall !== $("ask").hidden + $("ask").firstChild.textContent) refit();
+}
+if (mouse && !CARD) $("who").before($("hand")); // In the toolbar, where there is room.
+// The address and the buttons beside it.
+const mineNow = () => state?.mine.find((one) => "t=" + one.id === viewing), profileNow = () => (viewing === "new" ? whose : mineNow()?.profile || sessionOf(viewing?.slice(2))?.profile);
+function where() {
+  const at = viewing === "new" ? "" : page.url || "", now = site(at), rest = mouse && at.startsWith("https://") ? decode(at.slice(at.indexOf(now) + now.length)) : "";
+  $("place").replaceChildren(viewing === "new" ? "Search or enter an address" : now, rest.length > 1 ? el("span", { textContent: rest }) : "");
+  $("back").disabled = !page.back; $("forward").disabled = !page.forward; $("reload").disabled = $("more").disabled = viewing === "new";
+  $("star").classList.toggle("on", !!favorite());
+  if (state) { $("who").replaceChildren(face(profileNow())); $("who").title = profileOf(profileNow()) || "Private"; }
+}
+const decode = (text) => { try { return decodeURI(text); } catch { return text; } };
+const favorite = () => state?.favorites.find((one) => one.url === page.url);
+const keepIt = () => does(favorite() ? act("unmark", { url: page.url }) : act("mark", { url: page.url, title: page.title || site(page.url) }), () => setTimeout(where, 300));
+const goTo = (url) => (viewing === "new" ? openTab(url, whose) : does(act("go", { url })));
+$("take").onclick = () => send("take");
+$("give").onclick = () => { stop(); if (page.held) send("give"); if (CARD) close(); };
+
+// Typing: a real text box, invisible, so the phone opens its own keyboard. Its changes are sent as they happen.
+const typing = () => document.body.classList.contains("typing");
+function type(to = null) {
+  box_ = to;
+  const next = $(to?.secret && !mouse ? "secret" : "words");
+  if (next === $("words")) {
+    const prose = !!to?.prose;
+    Object.assign(next, { inputMode: to?.kind || "text", autocomplete: to?.fill || "off", autocapitalize: prose ? "sentences" : "off", spellcheck: prose, enterKeyHint: prose ? "enter" : "go" });
+    next.setAttribute("autocorrect", prose ? "on" : "off");
+  }
+  if (!mouse) document.body.classList.add("typing");
+  next.disabled = false;
+  keys = next; start();
+  keys.focus({ preventScroll: true }); // Must run inside the tap, or iPhone keeps the keyboard shut.
+  if (!mouse) { $(to?.secret ? "words" : "secret").disabled = true; measure(); reveal(); } // Or the arrows above the keyboard would stop on it.
+}
+// When the page's box already holds text, an invisible character here lets a held delete key keep going.
+const start = () => { typed = keys.value = !mouse && box_?.full ? EMPTY : ""; };
+function stop() { box_ = null; start(); if (!mouse && typing()) { document.body.classList.remove("typing"); hide(); keys.blur(); $("words").disabled = false; $("secret").value = ""; $("secret").disabled = true; refit(); } }
+function reveal() { if (box_) { const [, y, , h] = box_.at, room = area().h; place({ ...view, y: Math.min(0, room * 0.4 - (y + h / 2) * view.s) }); } }
+let idle;
+function follow() { // The page moved to another box, as sign-in pages do, or has none left.
+  if (mouse || !typing() || !box_) return;
+  clearTimeout(idle);
+  const now = page.fields.find((f) => f.on);
+  if (!now) idle = setTimeout(stop, 1800);
+  else if (now.secret !== !!box_.secret) type(now);
+  else { const moved = now.at.join() !== box_.at.join(); box_ = now; if (!typed) start(); if (moved) reveal(); }
+}
+function pasted(e) { const text = e.clipboardData.getData("text/plain"); if (text) { e.preventDefault(); e.stopPropagation(); if (mayTouch()) send("text", { add: text }); hush(); start(); } }
+addEventListener("paste", (e) => mouse && viewing && viewing !== "new" && !sheet.open && !e.target.closest?.("input") && pasted(e)); // After a click on a button of ours.
+for (const box of [$("words"), $("secret")]) {
+  box.addEventListener("input", (e) => {
+    if (e.isComposing && mouse) return;
+    // Only what Owner types, or picks on the phone, goes to the page. Never what a password manager fills in by itself.
+    if (box !== keys || (mouse ? !e.inputType : !typing()) || (box === $("secret") && !box_?.secret) || !mayTouch()) { box.value = box === keys ? typed : ""; return; }
+    if (!e.inputType && box.value && typed === EMPTY) { send("key", { key: "a", keys: 2 }); typed = ""; } // Filled in by the phone: replaces what was there.
+    const now = box.value;
+    let same = 0;
+    while (same < now.length && same < typed.length && now[same] === typed[same]) same++;
+    const back = [...typed.slice(same)].length, add = now.slice(same);
+    if (back || add) { send("text", { back, add }); hush(); }
+    typed = now;
+    if (!now) start();
+  });
+  box.addEventListener("compositionend", () => mouse && box.dispatchEvent(new InputEvent("input", { inputType: "insertCompositionText" })));
+  box.addEventListener("paste", pasted);
+  box.addEventListener("keydown", (e) => {
+    if (e.isComposing) return;
+    const held = e.altKey * 1 | e.ctrlKey * 2 | e.metaKey * 4 | e.shiftKey * 8, letter = e.key.toLowerCase();
+    if (e.key === "Backspace" && !box.value) { e.preventDefault(); return void (mayTouch() && send("text", { back: 1 })); } // Text that was there before.
+    if (e.key === "Escape" && !$("offer").hidden) { e.preventDefault(); return hush(); }
+    if (held & 6 && letter === "c") { e.preventDefault(); return void send("copy"); }
+    if (held & 6 && letter === "x") { e.preventDefault(); return void (mayTouch() && send("copy", { cut: true })); }
+    if ((held & 6 && "az".includes(letter)) || ["Enter", "Tab", "Escape", "Delete", "ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown", "Home", "End", "PageUp", "PageDown"].includes(e.key)) {
+      e.preventDefault(); if (mayTouch()) send("key", { key: e.key, keys: held }); start();
+    }
+  });
+  box.addEventListener("blur", () => mouse || setTimeout(() => typing() && !document.activeElement.matches(".keys,.step") && stop(), 80));
+}
+// The arrows above the iPhone keyboard go to the page's previous and next box.
+for (const [id, held] of [["before", 8], ["after", 0]]) $(id).addEventListener("focus", () => { if (typing()) send("key", { key: "Tab", keys: held }); start(); keys.focus({ preventScroll: true }); });
+
+// Signing in: what can be filled into the box he is in, right under it.
+let quiet = [], pressed = "", inBox = "", offered = ""; // Boxes by name: where it stays away, the one he clicked, and the one the page says he is in.
+const named = (f) => (f ? page.url + " " + f.nr : ""), hush = () => { quiet = [pressed, inBox]; offer(); }, presses = (f) => { quiet = []; pressed = named(f); offer(); };
+const fillIn = (data) => { hush(); return act("fill", data).then(() => mouse && !sheet.open && type()); };
+function enterLogin() {
+  const session = sessionOf(viewing.slice(2)), blank = session ? session.blank : !profileOf(profileNow()), { url } = page; // What he types is for this site, whatever the page does meanwhile.
+  form(site(url), "Fill", ({ save, ...data }) => fillIn({ ...data, url, save: !!save }), userField({ required: false }), passwordField({ required: false }), !blank && checkField("Save login", "save"));
+}
+function useLogin(one, code) {
+  const { url } = page, use = () => fillIn({ login: one.id, code, url, from: one.site });
+  if (one.site) sure(`Fill the login for ${one.site} into ${site(url)}?`, use, "Fill"); else does(use());
+}
+function offer() {
+  const box = $("offer"), f = viewing && !taken && !page.light && (page.mine || page.held) && page.fields.find((one) => one.on && (one.secret || one.fill)) || null, code = f?.fill === "one-time-code";
+  inBox = named(f);
+  const fit = (page.logins || []).filter((one) => !code || one.hasCode), asks = pressed === inBox, signs = f && !code && (fit.length || page.fields.some((one) => one.secret) || /log.?in|sign.?in|auth|account/i.test(page.url));
+  box.hidden = !f || sheet.open || quiet.includes(inBox) || !(asks || (fit.some((one) => !one.site) && !f.full)) || !(fit.length || signs);
+  if (box.hidden) return;
+  const now = JSON.stringify([inBox, code, fit, !!signs]);
+  if (now !== offered) {
+    offered = now;
+    box.replaceChildren(...[...fit.map((one) => el("button", { onclick: () => useLogin(one, code) }, icon(KEY), words(one.name || "No user name", join_(code && "Sign-in code", one.site)))),
+      signs && el("button", { onclick: enterLogin }, icon(PENCIL), words("Enter login"))].filter(Boolean));
+  }
+  const { w, h } = area(), [x, y, long, high] = f.at, wide = fit.length ? Math.min(w - 16, Math.max(260, Math.min(360, long * view.s))) : 160, under = view.y + (y + high) * view.s + 6;
+  box.style.width = wide + "px";
+  // With nothing saved it is a small button at the box's end, so the next box stays free.
+  Object.assign(box.style, { left: Math.max(8, Math.min(w - wide - 8, view.x + (fit.length ? x : x + long) * view.s - (fit.length ? 0 : wide))) + "px", top: (under + box.offsetHeight <= h - 8 ? under : Math.max(8, view.y + y * view.s - box.offsetHeight - 6)) + "px" });
+}
+$("offer").addEventListener("mousedown", (e) => e.preventDefault()); // The keys stay with the page.
+$("offer").addEventListener("wheel", (e) => e.stopPropagation(), { passive: true });
+
+// Copy and paste
+const hide = () => ($("menu").hidden = true);
+$("menu").addEventListener("mousedown", (e) => e.preventDefault());
+function float() { // Keeps the menu by the spot that was held while the page moves for the keyboard.
+  const menu = $("menu"), { w, h } = area(), x = view.x + last.x * view.s, y = view.y + last.y * view.s;
+  if (!menu.hidden) Object.assign(menu.style, { left: Math.max(8, Math.min(w - menu.offsetWidth - 8, x - menu.offsetWidth / 2)) + "px", top: Math.max(8, Math.min(h - menu.offsetHeight - 8, y > 90 ? y - 78 : y + 40)) + "px" });
+}
+function took({ text, held }) {
+  copied = text;
+  const show = () => {
+    $("copy").hidden = !text; $("paste").hidden = $("every").hidden = !held || !fieldAt(last);
+    $("menu").hidden = !text && $("paste").hidden;
+    float();
+  };
+  if (held || !mouse) show(); else if (text) navigator.clipboard.writeText(text).catch(show);
+}
+const paste = async () => { hide(); const text = await navigator.clipboard.readText().catch(() => ""); if (text && mayTouch()) send("text", { add: text }); };
+$("copy").onclick = () => navigator.clipboard.writeText(copied).then(hide);
+$("paste").onclick = paste;
+$("every").onclick = () => { send("key", { key: "a", keys: 2 }); send("copy", { held: true }); };
+
+// Touch: tap, scroll, pinch, and hold to select a word or drag.
+let finger = null, glide = 0, last = { x: 0, y: 0 };
+const spot = (p) => { $("spot").hidden = !p; if (p) Object.assign($("spot").style, { left: p.x + "px", top: p.y + "px" }); };
+function drag(dx, dy) {
+  const was = { ...view };
+  place({ ...view, x: view.x + dx, y: view.y + dy });
+  const left = { x: dx - (view.x - was.x), y: dy - (view.y - was.y) };
+  if (Math.abs(left.x) < 1 && Math.abs(left.y) < 1) return;
+  if (!mayTouch()) { finger = null; return; }
+  if (!$("offer").hidden) hush();
+  send("scroll", { ...inPage(finger?.now || { x: area().w / 2, y: area().h / 2 }), dx: -left.x / view.s, dy: -left.y / view.s });
+}
+const two = (e) => { const [a, b] = [...e.touches].map(at); return { far: Math.hypot(a.x - b.x, a.y - b.y), x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 }; };
+const mouseTo = (what, p, held) => send("mouse", { do: what, ...inPage(p), button: 0, held, count: 1 });
+stage.addEventListener("touchstart", (e) => {
+  if (e.target.closest("button,form")) return;
+  e.preventDefault(); if (e.target.closest("#note")) return; // He cannot see yet what he would touch.
+  cancelAnimationFrame(glide); hide();
+  clearTimeout(finger?.timer);
+  if (e.touches.length === 2) { if (finger?.mode === "drag") mouseTo("up", finger.now, 0); spot(); finger = { mode: "pinch", last: two(e) }; return; }
+  const p = at(e.touches[0]);
+  finger = { mode: "", from: p, now: p, time: e.timeStamp, speed: { x: 0, y: 0 } };
+  finger.timer = setTimeout(() => { if (finger && !finger.mode) { finger.mode = "hold"; spot(p); } }, 420);
+}, { passive: false });
+let queued = null;
+stage.addEventListener("touchmove", (e) => {
+  if (!finger) return;
+  e.preventDefault();
+  if (finger.mode === "pinch") {
+    if (e.touches.length < 2) return;
+    const now = two(e), was = finger.last, s = Math.min(Math.max(view.s * (now.far / was.far), least()), least() * 6), k = s / view.s;
+    place({ s, x: now.x - (was.x - view.x) * k, y: now.y - (was.y - view.y) * k }); finger.last = now; return;
+  }
+  const p = at(e.touches[0]), dx = p.x - finger.now.x, dy = p.y - finger.now.y;
+  if (!finger.mode) { if (Math.hypot(p.x - finger.from.x, p.y - finger.from.y) < 8) return; clearTimeout(finger.timer); finger.mode = "scroll"; }
+  if (finger.mode === "hold") { if (Math.hypot(p.x - finger.from.x, p.y - finger.from.y) < 6) return; if (!mayTouch()) { spot(); finger = null; return; } finger.mode = "drag"; mouseTo("down", finger.from, 1); }
+  const gap = Math.max(1, e.timeStamp - finger.time);
+  finger.now = p; finger.time = e.timeStamp;
+  if (finger.mode === "drag") { spot(p); return mouseTo("move", p, 1); }
+  finger.speed = { x: dx / gap, y: dy / gap };
+  queued ||= (requestAnimationFrame(() => { const q = queued; queued = null; drag(q.x, q.y); }), { x: 0, y: 0 });
+  queued.x += dx; queued.y += dy;
+}, { passive: false });
+function lift(e) {
+  if (!finger || e.touches.length) return;
+  e.preventDefault(); clearTimeout(finger.timer); spot();
+  const { mode, now, speed, time } = finger;
+  finger = null; if (now) last = inPage(now);
+  if (!mode && e.type === "touchend") tap();
+  else if (mode === "hold") { if (!mayTouch()) return; const f = fieldAt(last); send("hold", last); if (f && !f.options) type(f); }
+  else if (mode === "drag") { mouseTo("up", now, 0); setTimeout(() => send("copy"), 80); }
+  else if (mode === "scroll" && e.timeStamp - time < 60) {
+    let { x, y } = speed, before = performance.now();
+    const roll = (t) => { const ms = Math.min(40, t - before); before = t; x *= 0.998 ** ms; y *= 0.998 ** ms; if (Math.hypot(x, y) < 0.03) return; drag(x * ms, y * ms); glide = requestAnimationFrame(roll); };
+    glide = requestAnimationFrame(roll);
+  }
+}
+stage.addEventListener("touchend", lift, { passive: false });
+stage.addEventListener("touchcancel", lift, { passive: false });
+function fieldAt(q) { return page.fields.find(({ at: [x, y, w, h] }) => q.x >= x - 4 && q.y >= y - 4 && q.x <= x + w + 4 && q.y <= y + h + 4); }
+function tap() {
+  if (!mayTouch()) return;
+  const found = fieldAt(last);
+  if (found?.options) return showMenu(found);
+  send("tap", last); presses(found);
+  if (found) type(found); else stop();
+}
+
+// Mouse and keyboard, on a computer.
+if (mouse) {
+  let moved = null, buttons = 0;
+  const held = (e) => e.altKey * 1 | e.ctrlKey * 2 | e.metaKey * 4 | e.shiftKey * 8;
+  stage.addEventListener("mousedown", (e) => {
+    if (e.target.closest("button,form")) return;
+    e.preventDefault(); hide(); keys.focus({ preventScroll: true });
+    if (e.target.closest("#note") || !mayTouch()) return;
+    const q = inPage(at(e)), found = fieldAt(q);
+    if (found?.options) return showMenu(found);
+    last = q; presses(found);
+    buttons = e.buttons; send("mouse", { do: "down", ...q, button: e.button, held: e.buttons, count: e.detail, keys: held(e) }); start();
+  });
+  addEventListener("mouseup", (e) => { if (buttons) { buttons = 0; send("mouse", { do: "up", ...inPage(at(e)), button: e.button, held: e.buttons, count: e.detail, keys: held(e) }); } });
+  addEventListener("mousemove", (e) => { if (!page.held || page.light || (!buttons && !stage.contains(e.target))) return; moved ||= (requestAnimationFrame(() => { send("mouse", { do: "move", ...inPage(at(moved)), button: moved.buttons & 1 ? 0 : -1, held: moved.buttons, keys: held(moved) }); moved = null; }), e); moved = e; });
+  stage.addEventListener("wheel", (e) => { if (CARD && !page.held) return; e.preventDefault(); if (e.ctrlKey) return; const k = e.deltaMode ? 32 : 1; if (!$("offer").hidden) hush(); if (mayTouch()) send("scroll", { ...inPage(at(e)), dx: e.deltaX * k, dy: e.deltaY * k }); }, { passive: false });
+  stage.addEventListener("contextmenu", (e) => e.preventDefault());
+}
+
+// What the page needs from Owner
+function showMenu(f) { open("menu", list(...f.options.map((text, i) => text && line(() => { sheet.close(); send("choose", { field: f.menu, option: i }); }, words(text, "", i === f.value), i === f.value && icon(CHECK))).filter(Boolean))); }
+function question(m) {
+  const input = m.kind === "prompt" && el("input", { className: "alone", value: m.value, ariaLabel: "Answer" }), answer = (ok) => () => { sheet.close(); send("dialog", { ok, text: input ? input.value : "" }); };
+  open("dialog", el("div", {}, el("h2", { textContent: site(page.url) + " says" }), el("p", { textContent: m.kind === "beforeunload" ? "Leave this page? Changes may not be saved." : m.text }), input || "", el("div", { className: "row" }, m.kind !== "alert" && el("button", { className: "gray", textContent: "Cancel", onclick: answer(false) }), el("button", { className: "solid", textContent: "OK", onclick: answer(true) }))));
+}
+function choose({ many, accept }) {
+  const text = el("p", { textContent: `${site(page.url)} asks for ${many ? "files" : "a file"}.` }), input = el("input", { type: "file", multiple: many, accept, id: "device" });
+  const label = el("label", { className: "button solid", htmlFor: "device", textContent: many ? "Choose files" : "Choose a file" });
+  if (CARD) { text.textContent += " Add them in Core Browser."; return open("files", el("div", {}, text, toCore())); }
+  input.onchange = async () => {
+    const body = new FormData();
+    for (const file of input.files) body.append("file", file, file.name);
+    if (!input.files.length) return;
+    text.textContent = "Sending"; label.hidden = true;
+    const reply = await fetch("file", { method: "POST", headers: { "X-Screen": me }, body }).catch(() => null);
+    if (reply?.ok) return sheet.kind === "files" && sheet.close();
+    text.textContent = reply ? await reply.text() : "The file was not sent."; label.hidden = false; input.value = "";
+  };
+  open("files", el("div", {}, text, input, label));
+}
+const known = new Set(), kilo = (size) => (size < 1e6 ? Math.ceil(size / 1000) + " KB" : (size / 1e6).toFixed(1) + " MB");
+function saved(file) {
+  if (CARD || known.has(file.id)) return;
+  known.add(file.id);
+  if (file.error) return say(file.error);
+  open("saved", el("div", {}, el("h2", { textContent: file.name }), el("p", {}, el("small", { textContent: kilo(file.size) })), el("a", { className: "button solid", textContent: "Save", href: `download/${encodeURIComponent(viewing)}/${file.id}`, download: file.name, onclick: () => setTimeout(() => sheet.close()) })));
+}
+const press = (does) => () => { sheet.close(); does(); };
+const act_ = (path, name, does) => el("button", { onclick: press(does) }, icon(path), name);
+const STEPS = [0.5, 0.67, 0.75, 0.8, 0.9, 1, 1.1, 1.25, 1.5, 1.75, 2];
+function setZoom(to) { zoom = to; kept.zoom = to; measure(); const now = $("sheet").querySelector(".zoom button:nth-of-type(2)"); if (now) now.textContent = Math.round(zoom * 100) + "%"; }
+const step = (by) => setZoom(by < 0 ? STEPS.findLast((one) => one < zoom - 0.001) || STEPS[0] : STEPS.find((one) => one > zoom + 0.001) || STEPS.at(-1));
+function showMore() {
+  const id = viewing.slice(2), agent = viewing[0] === "s", other = small ? desk() : !page.phone, phone = small ? !desk() : page.phone;
+  open("more", el("div", {}, page.tabs?.length > 1 && (agent || !mouse) && list(...page.tabs.map((one) => item(el("button", { onclick: press(() => does(act("front", { tab: one.id }))) }, markOf(one.url), words(one.title || site(one.url), one.title && site(one.url), one.on), one.on && icon(CHECK)), cross("Close " + site(one.url), press(() => does(act("shut", { tab: one.id }))))))),
+    el("div", { className: "zoom" }, el("span", { textContent: "Zoom" }), el("button", { ariaLabel: "Smaller", onclick: () => step(-1) }, icon("M6 12h12")), el("button", { ariaLabel: "Usual size", textContent: Math.round(zoom * 100) + "%", onclick: () => setZoom(1) }), el("button", { ariaLabel: "Larger", onclick: () => step(1) }, icon(PLUS))),
+    el("div", { className: "acts" },
+      act_("M10.5 17a6.5 6.5 0 100-13 6.5 6.5 0 000 13zM15.5 15.5L20 20", "Find", () => seek(true)),
+      act_(phone ? COMPUTER : PHONE, phone ? "Desktop site" : "Mobile site", () => { if (agent && !mouse) { wide = !wide; measure(); } else does(act("device", { phone: !phone })); }),
+      act_(STAR, favorite() ? "Remove favorite" : "Add favorite", keepIt),
+      act_("M10 14a4 4 0 006 .5l2.5-2.5a4 4 0 00-5.7-5.7l-1.3 1.3M14 10a4 4 0 00-6-.5L5.5 12a4 4 0 005.7 5.7l1.3-1.3", "Copy link", () => navigator.clipboard.writeText(page.url).then(() => say("Link copied"), () => say("The link was not copied."))),
+      el("a", { href: "pdf/" + encodeURIComponent(viewing), download: "", onclick: () => setTimeout(() => sheet.close()) }, icon("M7 3.5h7l4 4v12a1 1 0 01-1 1H7a1 1 0 01-1-1v-15a1 1 0 011-1zM14 3.5v4h4M12 11v6M9.5 14.5L12 17l2.5-2.5"), "Save as PDF"),
+      act_("M9 4.5H6.5A1.5 1.5 0 005 6v13.5A1.5 1.5 0 006.5 21h11a1.5 1.5 0 001.5-1.5V6a1.5 1.5 0 00-1.5-1.5H15M9 3h6v4H9z", "Paste", paste),
+      !mouse && act_("M4.5 6h15a2 2 0 012 2v8a2 2 0 01-2 2h-15a2 2 0 01-2-2V8a2 2 0 012-2zM6 10h.01M9.5 10h.01M13 10h.01M16.5 10h.01M8 14.5h8", "Keyboard", () => mayTouch() && type()),
+      mouse && act_("M4 9V5a1 1 0 011-1h4M15 4h4a1 1 0 011 1v4M20 15v4a1 1 0 01-1 1h-4M9 20H5a1 1 0 01-1-1v-4", "Full screen", () => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen())),
+      mouse && act_("M4 5h16v14H4zM4 9.5h16", document.body.classList.contains("plain") ? "Show favorites" : "Hide favorites", () => { kept.plain = document.body.classList.toggle("plain") ? "1" : ""; refit(); }),
+      act_(HIDDEN, "Private tab", () => newTab("private")),
+      page.files?.length > 0 && act_("M12 4v11M7.5 11l4.5 4.5 4.5-4.5M5 19.5h14", "Downloads", () => open("files_", el("div", {}, el("h2", { textContent: "Downloads" }), list(...page.files.map((file) => item(el("a", { href: `download/${encodeURIComponent(viewing)}/${file.id}`, download: file.name }, words(file.name, file.error || kilo(file.size)))))))))),
+    list(line(press(() => (agent ? does(act("stop", { session: id }), mouse ? () => look(state.mine[0] ? "t=" + state.mine[0].id : "new") : close) : shut(mineNow(), page.tabs?.find((one) => one.on)))), el("span", { className: "red", textContent: agent ? "Stop this agent" : "Close tab" })))));
+}
+function showWho() {
+  const now = profileNow();
+  open("who", el("div", {}, list(...state.profiles.map((one) => line(() => { sheet.close(); newTab(one.id); }, face(one.id), words(one.name, "", one.id === now), one.id === now && icon(CHECK))), line(() => { sheet.close(); newTab("private"); }, face(""), words("Private", "No sign-ins, and nothing is kept")))));
+}
+$("who").onclick = showWho;
+// The address: a box in the toolbar on a computer, a sheet on a phone.
+function edit() { const box = $("url"); box.value = viewing === "new" ? "" : page.url === "about:blank" ? "" : page.url || ""; $("address").classList.add("editing"); box.focus(); box.select(); }
+$("place").onclick = () => (mouse ? edit() : viewing === "new" ? $("search").focus() : form("Address", "Go", ({ url }) => { sheet.close(); return act("go", { url }).catch((problem) => say(problem.message)); }, field("Address", { name: "url", value: page.url === "about:blank" ? "" : page.url || "", placeholder: "Search or enter an address", inputMode: "url", enterKeyHint: "go", autocapitalize: "off", autocomplete: "off" })));
+$("url").addEventListener("blur", () => $("address").classList.remove("editing"));
+$("url").addEventListener("keydown", (e) => {
+  if (e.key !== "Enter" && e.key !== "Escape") return;
+  e.preventDefault();
+  const to = $("url").value.trim();
+  $("url").blur(); if (viewing !== "new") type();
+  if (e.key === "Enter" && to) goTo(to);
+});
+$("back").onclick = () => mayTouch() && send("back");
+$("forward").onclick = () => mayTouch() && send("forward");
+$("reload").onclick = () => does(act("reload"));
+$("star").onclick = keepIt;
+$("more").onclick = showMore;
+$("all").onclick = () => go("browsers");
+// Finding words on the page.
+function seek(on) { if (finding === on) return; finding = on; $("find").hidden = !on; $("seek").value = ""; $("find").querySelector("small").textContent = ""; if (on) { stop(); $("seek").focus(); } else { if (viewing && viewing !== "new") { act("find", { text: "" }).catch(() => {}); if (mouse) type(); } refit(); } }
+let sought = 0;
+function find_(more, back) { const text = $("seek").value, turn = ++sought; act("find", { text, more, back }).then(({ count }) => { if (turn === sought) $("find").querySelector("small").textContent = !text ? "" : count ? String(count) : "None"; }, () => {}); }
+$("seek").addEventListener("input", () => find_(false));
+$("find").onsubmit = (e) => { e.preventDefault(); find_(true); };
+{ const [before, , end] = $("find").querySelectorAll("button"); before.onclick = () => find_(true, true); end.onclick = () => seek(false); }
+$("seek").addEventListener("keydown", (e) => { if (e.key === "Escape") seek(false); else if (e.key === "Enter" && e.shiftKey) { e.preventDefault(); find_(true, true); } });
+// Chrome's own shortcuts, for the page inside.
+const SHORT = { f: () => seek(true), l: edit, r: () => $("reload").click(), d: keepIt, "[": () => $("back").click(), "]": () => $("forward").click(), "-": () => step(-1), "=": () => step(1), "+": () => step(1), 0: () => setZoom(1) };
+if (mouse) addEventListener("keydown", (e) => {
+  if (!viewing || viewing === "new" || sheet.open || !(e.metaKey || e.ctrlKey) || e.altKey || !Object.hasOwn(SHORT, e.key.toLowerCase())) return;
+  e.preventDefault(); e.stopPropagation(); SHORT[e.key.toLowerCase()]();
+}, true);
+
+// A card in an agent's chat, as MCP Apps describes it: the chat program says which request or session this is, and gives this
+// page a ticket for its own connection. Nothing on the page or typed into it goes through that program or its agent.
+let asking = null, request = "", keyed = !!OWN, room = {}, entering = false, unlocked = false, near = false, taking = false, again = "", glimpse, tv;
+const darks = [...document.styleSheets].flatMap((sheet) => [...sheet.cssRules]).filter((rule) => /prefers-color-scheme/.test(rule.media?.mediaText));
+const calls = new Map(), chat = (more) => parent.postMessage({ jsonrpc: "2.0", ...more }, "*");
+const asks = (method, params) => new Promise((done, fail) => { const id = ++asked; calls.set(id, { done, fail }); chat({ id, method, params }); });
+const core = () => CARD.replace("ws", "http").replace(/card$/, "app/#" + (tv ? "s=" : "") + request), toCore = () => el("button", { className: "gray", textContent: "Open Core Browser", onclick: () => asks("ui/open-link", { url: core() }).catch(() => {}) });
+const full = () => room.displayMode === "fullscreen", display = (mode) => (mode === "fullscreen" && viewing && act("moving").catch(() => {}), asks("ui/request-display-mode", { mode })).then((now) => dress({ displayMode: now.mode }), () => {});
+const most = () => Math.min(560, room.containerDimensions?.maxHeight || 560);
+function fits() { // As tall as what it shows. A page gets all the chat allows.
+  if (!CARD) return;
+  document.documentElement.classList.toggle("live", !!viewing);
+  if (full()) return;
+  const height = viewing ? most() : Math.max(sheet.open ? 420 : 0, Math.ceil(main.getBoundingClientRect().height));
+  if (height !== fits.last) chat({ method: "ui/notifications/size-changed", params: { height: fits.last = height } });
+}
+function dress(more) {
+  room = { ...room, ...more };
+  if (room.theme) for (const rule of darks) rule.media.mediaText = room.theme === "dark" ? "all" : "not all"; // The chat's own setting, not the device's.
+  const all = document.documentElement;
+  all.classList.toggle("full", full()); all.classList.toggle("grows", !!room.availableDisplayModes?.includes("fullscreen"));
+  all.style.setProperty("--most", most() - 58 + "px");
+  fits(); refit();
+}
+async function enter() {
+  if (!request || entering || document.hidden || socket?.readyState < 2) return;
+  if (keyed) { // With this page's own key it needs no agent.
+    if (++tries > 5) ended("Not connected.", "Try again", () => { tries = 0; enter(); });
+    return join("@" + OWN + " " + request);
+  }
+  entering = true;
+  const got = await asks("tools/call", { name: "ticket", arguments: { id: request } }).catch(() => null), ticket = got?._meta?.["core-browser/ticket"];
+  entering = false;
+  if (ticket && ++tries < 6) return join(ticket);
+  if (got?.isError) { ended(got.content[0].text); return request = ""; }
+  ended("This is in Core Browser.");
+  main.querySelector(".ended").append(toCore());
+}
+function ended(text, act, does) {
+  if (viewing) leave();
+  state = null; sheet.close(); $("viewer").hidden = true; main.hidden = false;
+  main.replaceChildren(...glimpse ? [el("article", { className: "tv past" }, tv.picture.cloneNode())] : [], el("div", { className: "ended" }, el("p", { textContent: text }), act && el("button", { className: "gray", textContent: act, onclick: does })));
+  if (full()) display("inline");
+  fits();
+}
+function aside(m) { // This card shows no page now, because a later one does or because it is over.
+  tries = 0;
+  if (m.moved) glimpse = undefined;
+  ended(m.moved ? "This page is live further down." : m.over, m.moved ? "Show it here" : m.again && "Open again", ({ target }) => { target.disabled = true; does(act(m.moved ? "here" : "reopen"), () => {}); setTimeout(() => target.disabled = false, 3000); });
+}
+function shows(m) {
+  const [ask] = m.requests, first = m.pin === "right" && !unlocked;
+  unlocked = m.pin === "right";
+  if (viewing && !unlocked && !m.live) leave(); // After a lost connection.
+  tries = 0;
+  document.documentElement.classList.toggle("session", !!m.live);
+  if (m.picture) pictures.set(ask.id, el("img", { src: m.picture, alt: "The page now" }));
+  section = m.live ? "live" : "requests"; linked = null;
+  if (first && (m.live ? taking : ask.kind === "help" && m.sessions.length)) look("s=" + (m.live || ask.session)); // He has something to do on the page itself.
+  if (m.go && !viewing && !m.requests.length) look("s=" + m.live); // T3's phone app opens a new copy of the card for the full screen. He goes on in it.
+  render(); fits();
+}
+function showLive() { // Changed in place, so a new address does not take the PIN box from under his fingers.
+  const one = state?.sessions[0], ask = state?.requests[0], asks = taking && state.pin !== "right";
+  if (!one || viewing) return;
+  if (!tv) {
+    tv = { picture: el("img", { alt: "The page now", hidden: true, onload: fits }), blank: el("span"), what: el("span", { className: "words" }), pin: el("div"), button: el("button", { textContent: "Take control", onclick: take }) };
+    tv.line = el("div", { className: "ended" }, tv.what, grow(), tv.button);
+    tv.all = el("article", { className: "tv" }, el("button", { ariaLabel: "Full screen", onclick: () => full() || display("fullscreen") }, tv.picture, tv.blank), tv.line, tv.pin);
+  }
+  if (!tv.all.isConnected) main.replaceChildren(tv.all);
+  if (glimpse && tv.picture.src !== glimpse) tv.picture.src = glimpse;
+  tv.picture.hidden = !glimpse; tv.blank.hidden = !!glimpse;
+  tv.blank.textContent = glimpse === undefined ? "Opening" : one.controlled ? "You have control" : !one.url || one.url === "about:blank" ? "No page yet" : "Take control to see this page";
+  tv.what.replaceChildren(...words(ask?.title || one.purpose, one.url && site(one.url)).childNodes);
+  tv.button.className = ask ? "solid" : "gray"; tv.button.hidden = asks; tv.all.classList.toggle("asks", asks);
+  if (!asks) pinBox?.remove(), tv.pin.replaceChildren();
+  else if (state.pin !== "set") pinBox?.remove(), tv.pin.replaceChildren(unlock());
+  else if (!unlock().isConnected) tv.line.append(unlock()), tv.pin.replaceChildren(el("div", { className: "choices" }, toCore())); // There he is signed in.
+}
+// Without the PIN he can use the page as its agent could. What that agent would have to ask him for takes the PIN, and so does a request.
+function take() { taking = state.pin === "right" || !!state.requests.length; if (state.pin === "right" || !taking) return look("s=" + state.live); showLive(); pinBox?.focus(); }
+function lock(why) {
+  if (!page.light) { close(); taking = true; showLive(); say(why); return pinBox?.focus(); }
+  stop(); taking = true;
+  open("pin", el("div", {}, why && el("p", { textContent: why }), unlock(), state.pin === "set" && toCore()));
+  pinBox?.focus();
+}
+const grow = () => el("button", { className: "grow", ariaLabel: "Full screen", onclick: () => display("fullscreen") }, icon("M4 9V5a1 1 0 011-1h4M15 4h4a1 1 0 011 1v4M20 15v4a1 1 0 01-1 1h-4M9 20H5a1 1 0 01-1-1v-4"));
+if (CARD) {
+  document.documentElement.classList.add("chat");
+  for (const row of ["ask", "hand"]) $(row).firstChild.after(grow());
+  new ResizeObserver(fits).observe(main);
+  new IntersectionObserver((changes) => { near = changes.at(-1).isIntersecting; watch(); }, { rootMargin: "200px" }).observe($("app"));
+  addEventListener("message", ({ source, data }) => {
+    if (source !== parent || data?.jsonrpc !== "2.0") return;
+    if (!data.method) { const { done, fail } = calls.get(data.id) || {}; calls.delete(data.id); return data.error ? fail?.(new Error(data.error.message)) : done?.(data.result); }
+    if (data.method === "ui/notifications/tool-input") { request = String(data.params?.arguments?.id || ""); enter(); }
+    else if (data.method === "ui/notifications/host-context-changed") dress(data.params || {});
+    else if (data.method === "ui/resource-teardown") { request = ""; socket?.close(); chat({ id: data.id, result: {} }); }
+  });
+  asks("ui/initialize", { protocolVersion: "2026-01-26", appInfo: { name: "core-browser", version: "1.0" }, appCapabilities: { availableDisplayModes: ["inline", "fullscreen"] } })
+    .then(({ hostContext }) => { dress(hostContext || {}); chat({ method: "ui/notifications/initialized", params: {} }); }, () => {});
+} else { route(); join(); }
+</script>
+</body>
+</html>
