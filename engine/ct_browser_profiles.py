@@ -21,6 +21,7 @@ import stat
 import sqlite3
 import time
 from pathlib import Path
+import ct_browser_actions
 from ct_browser import ChatBrowser, ConversationHandle, BrowserUnavailable, valid_conversation
 from ct_credentials import CredentialVault, SignInBroker
 from ct_browser_activity import Activity
@@ -408,6 +409,7 @@ class BrowserProfiles:
 
     async def stop(self):
         await asyncio.gather(*(b.stop() for b in self.instances.values()))
+        await ct_browser_actions.stop_driver()
 
 
 def remove_tree(path: Path) -> None:
